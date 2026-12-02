@@ -27,9 +27,9 @@ export default function PracticeScreen() {
   ];
 
   const difficultyColors: Record<string, string> = {
-    Easy: '#00843D',
-    Medium: '#FFB300',
-    Hard: '#DC3545',
+    Easy: Colors.green,
+    Medium: Colors.warning,
+    Hard: Colors.error,
   };
 
   // Separate special exams from regular ones
@@ -53,7 +53,7 @@ export default function PracticeScreen() {
         activeOpacity={0.7}
       >
         <View style={styles.reviewIcon}>
-          <Ionicons name="alert-circle" size={28} color="#DC3545" />
+          <Ionicons name="alert-circle" size={28} color={Colors.error} />
         </View>
         <View style={styles.reviewContent}>
           <Text style={styles.reviewTitle}>📋 Review Wrong Answers</Text>
@@ -201,10 +201,10 @@ const styles = StyleSheet.create({
     marginHorizontal: Spacing.lg,
     marginBottom: Spacing.lg,
     padding: Spacing.lg,
-    backgroundColor: '#FFE5E5',
+    backgroundColor: Colors.errorTint,
     borderRadius: BorderRadius.lg,
     borderLeftWidth: 4,
-    borderLeftColor: '#DC3545',
+    borderLeftColor: Colors.error,
     ...Shadows.small,
   },
   reviewIcon: {
@@ -374,7 +374,7 @@ const styles = StyleSheet.create({
   specialExamCard: {
     borderWidth: 2,
     borderColor: Colors.gold,
-    backgroundColor: '#FFF9E6',
+    backgroundColor: Colors.lightGold,
   },
   examHeader: {
     flexDirection: 'row',
@@ -411,7 +411,7 @@ const styles = StyleSheet.create({
     marginBottom: 4,
   },
   examDesc: {
-    fontSize: 11,
+    fontSize: Fonts.sizes.xs,
     color: Colors.gray,
     lineHeight: 15,
     marginBottom: Spacing.sm,

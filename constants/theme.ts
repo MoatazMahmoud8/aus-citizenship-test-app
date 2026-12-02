@@ -40,6 +40,33 @@ export const Colors = {
   australiaColor: '#002B7F',
   democraticColor: '#00843D',
   governmentColor: '#FFD700',
+
+  // Gold shades
+  goldLight: '#FFE680',
+  goldDark: '#B8860B',
+
+  // Dark red shades (serious alert banner)
+  errorDark: '#A61C2E',
+  errorDarker: '#7D1620',
+
+  // Tinted surfaces and borders (light variants of the status colours).
+  // Screens must use these tokens instead of hardcoding hex values, so the
+  // whole app draws from one palette.
+  errorLight: '#FFF3F3',
+  errorTint: '#FFE5E5',
+  errorBorder: '#F4C7CC',
+  successBorder: '#BEE5C8',
+  infoLight: '#E5F2FF',
+  infoBorder: '#DDE7FF',
+  warningLight: '#FFF3CD',
+  warningText: '#856404',
+
+  // Second stops for the home-screen badge gradients (lighter tint of the
+  // matching base colour: blue, green, error, darkGray)
+  gradientBlue: '#0048CC',
+  gradientGreen: '#00A84D',
+  gradientRed: '#E85565',
+  gradientGray: '#6C757D',
 };
 
 export const Fonts = {
@@ -56,6 +83,22 @@ export const Fonts = {
     hero: 36,
   },
 };
+
+// Font Size preference (Settings → Display, stored in AppSettings.fontSize).
+// Applied as a multiplier over the base type scale for the reading-heavy
+// text — quiz question/options/explanation and study content — via
+// scaledSize(). Chrome (headers, buttons, tab labels) keeps the base scale.
+export type FontSizePreference = 'small' | 'medium' | 'large';
+
+export const FontSizeScales: Record<FontSizePreference, number> = {
+  small: 0.875,
+  medium: 1,
+  large: 1.125,
+};
+
+export function scaledSize(size: number, pref: FontSizePreference): number {
+  return Math.round(size * FontSizeScales[pref]);
+}
 
 export const Spacing = {
   xs: 4,

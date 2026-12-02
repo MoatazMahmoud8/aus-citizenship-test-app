@@ -4,7 +4,7 @@ export const valuesQuestions: Question[] = [
   {
     id: 1,
     question: 'Which one of these is an example of Australian values?',
-    options: ['Racism', 'Fairness', 'Drinking'],
+    options: ['Discrimination', 'Fairness', 'Selfishness'],
     correctAnswer: 1,
     category: 'australian_values',
     isValuesQuestion: true,
@@ -313,7 +313,7 @@ export const valuesQuestions: Question[] = [
   {
     id: 31,
     question: 'Which of these statements about freedom of association is correct?',
-    options: ['Individuals can be compelled to join certain religious organisation', 'Australians can gather freely with others', 'Australians cannot protest against a government action'],
+    options: ['Individuals can be compelled to join certain religious organisations', 'Australians can gather freely with others', 'Australians cannot protest against a government action'],
     correctAnswer: 1,
     category: 'australian_values',
     isValuesQuestion: true,
@@ -333,7 +333,7 @@ export const valuesQuestions: Question[] = [
   {
     id: 33,
     question: 'What is Australia\'s official national religion?',
-    options: ['Christian', 'None', 'Protestant'],
+    options: ['Christian', 'Australia has no official national religion', 'Protestant'],
     correctAnswer: 1,
     category: 'australian_values',
     isValuesQuestion: true,
@@ -467,16 +467,6 @@ export const valuesQuestions: Question[] = [
     source: 'Our Common Bond - Australian Values',
   },
   {
-    id: 46,
-    question: 'In Australia, why is a woman able to apply for any university?',
-    options: ['Because her father approves it', 'Because both men and women have equal access to education', 'Because she is from Europe'],
-    correctAnswer: 1,
-    category: 'australian_values',
-    isValuesQuestion: true,
-    explanation: 'Both men and women have equal access to education in Australia, regardless of any other factors.',
-    source: 'Our Common Bond - Australian Values',
-  },
-  {
     id: 47,
     question: 'Which of these statements about equality of men and women in Australia is correct?',
     options: ['Only men have the right to make their own independent choices about personal matters', 'Physical violence against a spouse or partner is not a criminal offence in Australia', 'Men and women should be provided equality of opportunity to pursue their goals and interests'],
@@ -486,16 +476,6 @@ export const valuesQuestions: Question[] = [
     explanation: 'Gender equality means men and women should have equal opportunity to pursue their goals and interests.',
     source: 'Our Common Bond - Australian Values',
     recallCount: 1,
-  },
-  {
-    id: 48,
-    question: 'Which of these statements about equality of men and women in Australia is correct?',
-    options: ['It is legal to discriminate against a person because of their gender', 'Men and women are treated equally in courts of law', 'A woman cannot get a job ahead of a man, even if she has better qualifications and skills'],
-    correctAnswer: 1,
-    category: 'australian_values',
-    isValuesQuestion: true,
-    explanation: 'Men and women are treated equally in courts of law and in all aspects of Australian society.',
-    source: 'Our Common Bond - Australian Values',
   },
   {
     id: 49,
@@ -561,7 +541,7 @@ export const valuesQuestions: Question[] = [
   },
   {
     id: 55,
-    question: 'In Australia, achievement in life should be a result of?',
+    question: 'In Australia, what should achievement in life be a result of?',
     options: ['Their wealth or background', 'Which social class they belong to', 'Their hard work and talents'],
     correctAnswer: 2,
     category: 'australian_values',
@@ -661,16 +641,6 @@ export const valuesQuestions: Question[] = [
     source: 'Our Common Bond - Australian Values',
   },
   {
-    id: 65,
-    question: 'Which of these statements about mutual respect and tolerance is correct?',
-    options: ['People should not be tolerant of each other where they find that they disagree', 'The lawful actions of the police should be supported', 'Racism has a certain place in Australia'],
-    correctAnswer: 1,
-    category: 'australian_values',
-    isValuesQuestion: true,
-    explanation: 'Supporting the lawful actions of the police is part of mutual respect and maintaining social order.',
-    source: 'Our Common Bond - Australian Values',
-  },
-  {
     id: 66,
     question: 'What does it mean to value the principles of mutual respect and tolerance?',
     options: ['Listening to others and respecting their views and opinions, even when they are different from your own', 'Listening to others but not respecting their views and opinions when they are different from your own', 'People should not be tolerant of each other where they find that they disagree'],
@@ -744,11 +714,11 @@ export const valuesQuestions: Question[] = [
   {
     id: 73,
     question: 'Which of the following is an example of mateship in Australia?',
-    options: ['Taking a meal to an elderly neighbor', 'Voting in a federal election', 'Surfing and drinking'],
+    options: ['Taking a meal to an elderly neighbour', 'Voting in a federal election', 'Surfing and drinking'],
     correctAnswer: 0,
     category: 'australian_values',
     isValuesQuestion: true,
-    explanation: 'Taking a meal to an elderly neighbor is an example of mateship — looking out for and helping others.',
+    explanation: 'Taking a meal to an elderly neighbour is an example of mateship — looking out for and helping others.',
     source: 'Our Common Bond - Australian Values',
     recallCount: 2,
   },
@@ -781,28 +751,6 @@ export const valuesQuestions: Question[] = [
     isValuesQuestion: true,
     explanation: 'Volunteering or fundraising for a charity is a great way to contribute to and strengthen the Australian community.',
     source: 'Our Common Bond - Australian Values',
-  },
-  {
-    id: 77,
-    question: 'What is the national language of Australia?',
-    options: ['English', 'American', 'Scottish'],
-    correctAnswer: 0,
-    category: 'australian_values',
-    isValuesQuestion: true,
-    explanation: 'English is the national language of Australia and is valued as an important unifying element of society.',
-    source: 'Our Common Bond - Australian Values',
-    recallCount: 2,
-  },
-  {
-    id: 78,
-    question: 'Which of these statements about the English language is correct?',
-    options: ['People living in Australia don\'t have to make an effort to learn English', 'It is not essential for economic participation and social cohesion', 'It is valued as an important unifying element of society'],
-    correctAnswer: 2,
-    category: 'australian_values',
-    isValuesQuestion: true,
-    explanation: 'English is valued as an important unifying element of Australian society.',
-    source: 'Our Common Bond - Australian Values',
-    recallCount: 2,
   },
   {
     id: 79,
@@ -839,7 +787,7 @@ export const valuesQuestions: Question[] = [
   {
     id: 82,
     question: 'Which of these statements about helping to keep our society safe is correct?',
-    options: ['If a person in Australia sees or has knowledge of a child being abused, they should talk directly to the parents and not involve the police', 'If people suspect their friend or neighbor may be planning to commit a serious crime, they should report this to Australian government authorities as soon as possible', 'Only the police has responsibilities to help protect Australian society'],
+    options: ['If a person in Australia sees or has knowledge of a child being abused, they should talk directly to the parents and not involve the police', 'If people suspect their friend or neighbour may be planning to commit a serious crime, they should report this to Australian government authorities as soon as possible', 'Only the police has responsibilities to help protect Australian society'],
     correctAnswer: 1,
     category: 'australian_values',
     isValuesQuestion: true,
@@ -869,7 +817,7 @@ export const valuesQuestions: Question[] = [
   {
     id: 85,
     question: 'Which of these is an example of cyber abuse?',
-    options: ['Stalking a person online', 'Making racially abusive comments about a person in a public space', 'Sharing sexual photos or videos with consent'],
+    options: ['Stalking a person online', 'Making racially abusive comments about a person in a public space', 'Sharing photos or videos with the person\'s consent'],
     correctAnswer: 0,
     category: 'australian_values',
     isValuesQuestion: true,
@@ -1010,7 +958,6 @@ export const valuesQuestions: Question[] = [
     source: 'Our Common Bond - Australian Values',
     recallCount: 1,
   },
-
 ];
 
 export default valuesQuestions;

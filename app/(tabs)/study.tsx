@@ -206,10 +206,10 @@ const styles = StyleSheet.create({
     marginHorizontal: Spacing.lg,
     marginBottom: Spacing.lg,
     padding: Spacing.md,
-    backgroundColor: '#FFF3F3',
+    backgroundColor: Colors.errorLight,
     borderRadius: BorderRadius.md,
     borderWidth: 1,
-    borderColor: '#FFCDD2',
+    borderColor: Colors.errorBorder,
   },
   warningContent: {
     flex: 1,

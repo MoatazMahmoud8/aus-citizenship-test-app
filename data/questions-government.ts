@@ -4,11 +4,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 501,
     question: 'At the citizenship ceremony, what do you pledge?',
-    options: [
-      'To uphold and obey the laws of Australia',
-      'To serve in the British Army if required to',
-      'To own a property in Australia',
-    ],
+    options: ['To uphold and obey the laws of Australia', 'To serve in the British Army if required to', 'To own a property in Australia'],
     correctAnswer: 0,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -18,11 +14,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 502,
     question: 'What form of government does Australia have?',
-    options: [
-      'Parliamentary Monarchy',
-      'Republic',
-      'Parliamentary democracy',
-    ],
+    options: ['Parliamentary Monarchy', 'Republic', 'Parliamentary democracy'],
     correctAnswer: 2,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -32,11 +24,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 503,
     question: 'In Australia, who must enrol to vote in federal, state and territory elections and referenda on constitutional change?',
-    options: [
-      'All citizens',
-      'Citizens and permanent residents aged 18 years or over',
-      'Citizens aged 18 years or over',
-    ],
+    options: ['All citizens', 'Citizens and permanent residents aged 18 years or over', 'Citizens aged 18 years or over'],
     correctAnswer: 2,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -46,11 +34,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 504,
     question: 'In Australia, how do citizens have a say on how Australia is governed?',
-    options: [
-      'By voting directly for a Prime Minister',
-      'By voting for a person to represent them in parliament',
-      'Citizens get paid to vote',
-    ],
+    options: ['By voting directly for a Prime Minister', 'By voting for a person to represent them in parliament', 'Citizens get paid to vote'],
     correctAnswer: 1,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -60,11 +44,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 505,
     question: 'What happens if you are not correctly enrolled to vote?',
-    options: [
-      'You are not able to vote in an election',
-      'You might lose your citizenship',
-      'The election is delayed',
-    ],
+    options: ['You are not able to vote in an election', 'You might lose your citizenship', 'The election is delayed'],
     correctAnswer: 0,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -74,11 +54,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 506,
     question: 'What is the significance of being on the electoral roll?',
-    options: [
-      'You may vote in Australian elections and referenda on constitutional change',
-      'You may become an elected representative',
-      'Voting is compulsory in Australian elections and referenda on constitutional change',
-    ],
+    options: ['You may vote in Australian elections and referenda on constitutional change', 'You may become an elected representative', 'Voting is compulsory in Australian elections and referenda on constitutional change'],
     correctAnswer: 0,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -88,11 +64,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 507,
     question: 'What does AEC stand for?',
-    options: [
-      'Australian Electoral Commission',
-      'Australian Electoral Centre',
-      'Australian Energy Commission',
-    ],
+    options: ['Australian Electoral Commission', 'Australian Electoral Centre', 'Australian Energy Commission'],
     correctAnswer: 0,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -102,11 +74,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 508,
     question: 'What is the Australian Electoral Commission?',
-    options: [
-      'A governmental organisation',
-      'A private company',
-      'A Commonwealth agency',
-    ],
+    options: ['A governmental organisation', 'A private company', 'A Commonwealth agency'],
     correctAnswer: 2,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -116,11 +84,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 509,
     question: 'Which of these statements about the Australian Electoral Commission (AEC) is correct?',
-    options: [
-      'Political parties or people in government can influence the decisions of the AEC',
-      'It decides which party will win the election',
-      'It maintains the Commonwealth electoral roll',
-    ],
+    options: ['Political parties or people in government can influence the decisions of the AEC', 'It decides which party will win the election', 'It maintains the Commonwealth electoral roll'],
     correctAnswer: 2,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -130,11 +94,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 510,
     question: 'Who conducts federal elections and referendums and maintains the Commonwealth electoral roll?',
-    options: [
-      'The Federal Government',
-      'The political parties',
-      'The Australian Electoral Commission',
-    ],
+    options: ['The Federal Government', 'The political parties', 'The Australian Electoral Commission'],
     correctAnswer: 2,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -144,11 +104,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 511,
     question: 'How does the Australian Electoral Commission (AEC) help voters?',
-    options: [
-      'The AEC is responsible for conducting federal elections and referendums',
-      'The AEC suggests who people should vote for',
-      'The AEC provides voters with financial compensation in exchange for their vote',
-    ],
+    options: ['The AEC is responsible for conducting federal elections and referendums', 'The AEC suggests who people should vote for', 'The AEC provides voters with financial compensation in exchange for their vote'],
     correctAnswer: 0,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -158,11 +114,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 512,
     question: 'How do people vote in Australia?',
-    options: [
-      'By secret ballot',
-      'By open ballot',
-      'Online',
-    ],
+    options: ['By secret ballot', 'By open ballot', 'Online'],
     correctAnswer: 0,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -172,11 +124,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 513,
     question: 'Who can influence the decisions of the Australian Electoral Commission?',
-    options: [
-      'Political parties can influence the decisions of the Australian Electoral Commission',
-      'Certain people in government can influence the decisions of the Australian Electoral Commission',
-      'Political parties or people in government cannot influence the decisions of the AEC',
-    ],
+    options: ['Political parties can influence the decisions of the Australian Electoral Commission', 'Certain people in government can influence the decisions of the Australian Electoral Commission', 'Political parties or people in government cannot influence the decisions of the AEC'],
     correctAnswer: 2,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -186,11 +134,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 514,
     question: 'Which of these statements about voting in Australian elections is correct?',
-    options: [
-      'Voting is by a show of hands',
-      'People are free and safe to vote for any candidate',
-      'People must write their name on their vote',
-    ],
+    options: ['Voting is by a show of hands', 'People are free and safe to vote for any candidate', 'People must write their name on their vote'],
     correctAnswer: 1,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -201,11 +145,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 515,
     question: 'What does voting by secret ballot mean?',
-    options: [
-      'Other people can see who you vote for',
-      'Voting is not compulsory in Australia',
-      'No one is allowed to know whom you have voted for, unless you choose to tell them',
-    ],
+    options: ['Other people can see who you vote for', 'Voting is not compulsory in Australia', 'No one is allowed to know whom you have voted for, unless you choose to tell them'],
     correctAnswer: 2,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -216,11 +156,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 516,
     question: 'Who can force you to tell them who you have voted for?',
-    options: [
-      'The mayor of your community',
-      'Your boss',
-      'No one',
-    ],
+    options: ['The mayor of your community', 'Your boss', 'No one'],
     correctAnswer: 2,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -230,11 +166,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 517,
     question: 'Once you are on the electoral roll, what happens if you do not vote in an election and do not have a good reason for not voting?',
-    options: [
-      'You might lose your citizenship',
-      'You may have to pay a fine',
-      'Nothing',
-    ],
+    options: ['You might lose your citizenship', 'You may have to pay a fine', 'Nothing'],
     correctAnswer: 1,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -244,11 +176,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 518,
     question: 'Why is there compulsory voting in Australia?',
-    options: [
-      'It is a way to know exactly how many citizens are in Australia',
-      'Because Australia still follows the old British election rules',
-      'To make sure that the people have a say in who will govern and represent them in parliament',
-    ],
+    options: ['It is a way to know exactly how many citizens are in Australia', 'Because Australia still follows the old British election rules', 'To make sure that the people have a say in who will govern and represent them in parliament'],
     correctAnswer: 2,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -258,11 +186,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 519,
     question: 'Which of these statements about voting in Australian elections is correct?',
-    options: [
-      'By voting, you get to have your say in how Australia is governed',
-      'Voting is not compulsory in Australia, but is highly recommended',
-      'If you do not vote in an election and do not have a good reason for not voting, you may go to jail',
-    ],
+    options: ['By voting, you get to have your say in how Australia is governed', 'Voting is not compulsory in Australia, but is highly recommended', 'If you do not vote in an election and do not have a good reason for not voting, you may go to jail'],
     correctAnswer: 0,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -272,11 +196,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 520,
     question: 'Who can you contact to raise your concerns about government policy?',
-    options: [
-      'Your elected representative',
-      'The Prime Minister',
-      'No one',
-    ],
+    options: ['Your elected representative', 'The Prime Minister', 'No one'],
     correctAnswer: 0,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -286,11 +206,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 521,
     question: 'In Australian politics, when should your suggestions be considered?',
-    options: [
-      'When you attend a session at the Australian Parliament to discuss matters that concern you',
-      'You cannot suggest anything once a government has been elected',
-      'When you tell your elected representative a law needs to be changed',
-    ],
+    options: ['When you attend a session at the Australian Parliament to discuss matters that concern you', 'You cannot suggest anything once a government has been elected', 'When you tell your elected representative a law needs to be changed'],
     correctAnswer: 2,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -300,11 +216,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 522,
     question: 'In Australia, who can have a say in forming the laws and policies of a government?',
-    options: [
-      'Only members of parliament',
-      'Only the King and the Prime Minister',
-      'All Australians',
-    ],
+    options: ['Only members of parliament', 'Only the King and the Prime Minister', 'All Australians'],
     correctAnswer: 2,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -314,11 +226,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 523,
     question: 'What was the system of government in Australia before 1901?',
-    options: [
-      'Australia was made up of six separate, self-governing British colonies',
-      'Australia was made up of six separate British colonies directly governed by the British government',
-      'The colonies were united into a federation of states called the Commonwealth of Australia',
-    ],
+    options: ['Australia was made up of six separate, self-governing British colonies', 'Australia was made up of six separate British colonies directly governed by the British government', 'The colonies were united into a federation of states called the Commonwealth of Australia'],
     correctAnswer: 0,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -328,11 +236,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 524,
     question: 'Before 1901, how were the separate British colonies in Australia governing themselves?',
-    options: [
-      'Each colony had its own constitution but they were all following the same British laws',
-      'Each colony had its own constitution and its own laws relating to specific matters',
-      'They were directly governed by the British government',
-    ],
+    options: ['Each colony had its own constitution but they were all following the same British laws', 'Each colony had its own constitution and its own laws relating to specific matters', 'They were directly governed by the British government'],
     correctAnswer: 1,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -342,11 +246,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 525,
     question: 'Which of the following is a reason why people wanted to unite the colonies to form a single Australian nation?',
-    options: [
-      'Trade and transport between the colonies was expensive and slow',
-      'Enforcing the law across borders was too easy',
-      'The separate colonies had strong systems of defense',
-    ],
+    options: ['Trade and transport between the colonies was expensive and slow', 'Enforcing the law across borders was too easy', 'The separate colonies had strong systems of defence'],
     correctAnswer: 0,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -356,11 +256,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 526,
     question: 'Which of the following is a reason why people wanted to unite the colonies to form a single Australian nation?',
-    options: [
-      'Sporting teams were only representing their own colony internationally',
-      'An Australian culture was not developing in songs and art',
-      "Australia's national identity was beginning to form",
-    ],
+    options: ['Sporting teams were only representing their own colony internationally', 'An Australian culture was not developing in songs and art', 'Australia\'s national identity was beginning to form'],
     correctAnswer: 2,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -370,11 +266,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 527,
     question: 'When were the colonies united into a federation of states?',
-    options: [
-      '1 January 1901',
-      '1 July 1901',
-      '1 January 1910',
-    ],
+    options: ['1 January 1901', '1 July 1901', '1 January 1910'],
     correctAnswer: 0,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -384,11 +276,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 528,
     question: 'What is the name of the federation of states that formed when the colonies were united?',
-    options: [
-      'The Federation of Australia',
-      'The United States of Australia',
-      'The Commonwealth of Australia',
-    ],
+    options: ['The Federation of Australia', 'The United States of Australia', 'The Commonwealth of Australia'],
     correctAnswer: 2,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -398,11 +286,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 529,
     question: 'What is the name of the legal document that sets out the basic rules for the government of Australia?',
-    options: [
-      'The Commonwealth of Australia Constitution Act 1900',
-      'The British Act of Parliament 1900',
-      'The Federation of Australia Constitution Act 1900',
-    ],
+    options: ['The Commonwealth of Australia Constitution Act 1900', 'The British Act of Parliament 1900', 'The Federation of Australia Constitution Act 1900'],
     correctAnswer: 0,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -410,27 +294,9 @@ export const governmentQuestions: Question[] = [
     source: 'Our Common Bond - Government and the Law',
   },
   {
-    id: 530,
-    question: 'What is the Australian Commonwealth?',
-    options: [
-      "The name of Australia's first rugby team",
-      'The Australian Parliament',
-      'The federation of states and territories',
-    ],
-    correctAnswer: 2,
-    category: 'government_and_law',
-    isValuesQuestion: false,
-    explanation: 'The Australian Commonwealth refers to the federation of states and territories.',
-    source: 'Our Common Bond - Government and the Law',
-  },
-  {
     id: 531,
     question: 'What happened in Australia on 1 January 1901?',
-    options: [
-      'The birth of the King of Australia',
-      'The colonies became one independent nation',
-      'Aboriginal peoples were allowed to be counted in the Census',
-    ],
+    options: ['The birth of the King of Australia', 'The colonies became one independent nation', 'Aboriginal peoples were allowed to be counted in the Census'],
     correctAnswer: 1,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -440,11 +306,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 532,
     question: 'When did the Australian Constitution come into effect?',
-    options: [
-      'On 1 January 1910',
-      'On 1 January 1901',
-      'On 1 July 1901',
-    ],
+    options: ['On 1 January 1910', 'On 1 January 1901', 'On 1 July 1901'],
     correctAnswer: 1,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -452,27 +314,9 @@ export const governmentQuestions: Question[] = [
     source: 'Our Common Bond - Government and the Law',
   },
   {
-    id: 533,
-    question: 'What is the Commonwealth of Australia?',
-    options: [
-      'Six separate, self-governing British colonies',
-      'A British territory',
-      'An independent nation',
-    ],
-    correctAnswer: 2,
-    category: 'government_and_law',
-    isValuesQuestion: false,
-    explanation: 'The Commonwealth of Australia is an independent nation formed through federation in 1901.',
-    source: 'Our Common Bond - Government and the Law',
-  },
-  {
     id: 534,
     question: 'Which one of the following was established by the Australian Constitution?',
-    options: [
-      "The King's day-to-day role in government",
-      "The name of Australia's National rugby team",
-      'The High Court of Australia',
-    ],
+    options: ['The King\'s day-to-day role in government', 'The name of Australia\'s National rugby team', 'The High Court of Australia'],
     correctAnswer: 2,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -482,11 +326,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 535,
     question: 'What does the Parliament of the Commonwealth of Australia consist of?',
-    options: [
-      'A judicial power',
-      'An executive power',
-      'A House of Representatives and a Senate',
-    ],
+    options: ['A judicial power', 'An executive power', 'A House of Representatives and a Senate'],
     correctAnswer: 2,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -496,11 +336,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 536,
     question: 'What power does the High Court of Australia have?',
-    options: [
-      'The ultimate power to apply and interpret the laws of Australia',
-      'The power to put the laws into practice',
-      'The power to make and change the laws',
-    ],
+    options: ['The ultimate power to apply and interpret the laws of Australia', 'The power to put the laws into practice', 'The power to make and change the laws'],
     correctAnswer: 0,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -510,11 +346,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 537,
     question: 'How can the Australian Constitution be changed?',
-    options: [
-      'It can only be changed by the Prime Minister',
-      'It can only be changed through a special vote',
-      'It can only be changed by His Majesty King Charles III',
-    ],
+    options: ['It can only be changed by the Prime Minister', 'It can only be changed through a special vote', 'It can only be changed by His Majesty King Charles III'],
     correctAnswer: 1,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -524,11 +356,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 538,
     question: 'How can the Australian people change the Australian Constitution?',
-    options: [
-      'By voting in a referendum',
-      'Through a revolution',
-      'The Australian Constitution cannot be changed',
-    ],
+    options: ['By voting in a referendum', 'Through a revolution', 'The Australian Constitution cannot be changed'],
     correctAnswer: 0,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -536,27 +364,9 @@ export const governmentQuestions: Question[] = [
     source: 'Our Common Bond - Government and the Law',
   },
   {
-    id: 539,
-    question: 'What is a referendum?',
-    options: [
-      'A special vote to nominate another Prime Minister',
-      'A national demographic survey',
-      'A vote to change the Australian Constitution',
-    ],
-    correctAnswer: 2,
-    category: 'government_and_law',
-    isValuesQuestion: false,
-    explanation: 'A referendum is a special vote held to change the Australian Constitution.',
-    source: 'Our Common Bond - Government and the Law',
-  },
-  {
     id: 540,
-    question: "In which referendum did more than 90 per cent of Australians vote 'Yes' to allow Aboriginal peoples to be counted in the Census?",
-    options: [
-      'The 1967 Referendum',
-      'The 1947 Referendum',
-      'The 1987 Referendum',
-    ],
+    question: 'In which referendum did more than 90 per cent of Australians vote \'Yes\' to allow Aboriginal peoples to be counted in the Census?',
+    options: ['The 1967 Referendum', 'The 1947 Referendum', 'The 1987 Referendum'],
     correctAnswer: 0,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -566,11 +376,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 541,
     question: 'What needs to be present in a referendum for the Australian Constitution to be changed?',
-    options: [
-      'A single majority',
-      'A double majority',
-      'A triple majority',
-    ],
+    options: ['A single majority', 'A double majority', 'A triple majority'],
     correctAnswer: 1,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -580,11 +386,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 542,
     question: 'In a referendum, what does a double majority mean?',
-    options: [
-      'The majority of voters in a majority of states and a majority of voters across the nation must vote for the change',
-      'The majority of voters in all the states and a majority of voters across the nation must vote for the change',
-      'The majority of voters in a majority of states must vote for the change',
-    ],
+    options: ['The majority of voters in a majority of states and a majority of voters across the nation must vote for the change', 'The majority of voters in all the states and a majority of voters across the nation must vote for the change', 'The majority of voters in a majority of states must vote for the change'],
     correctAnswer: 0,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -594,11 +396,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 543,
     question: 'What are the different types of powers in the Australian government?',
-    options: [
-      'Legislative, executive and royal',
-      'Executive, judicial and royal',
-      'Legislative, executive and judicial',
-    ],
+    options: ['Legislative, executive and royal', 'Executive, judicial and royal', 'Legislative, executive and judicial'],
     correctAnswer: 2,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -608,11 +406,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 544,
     question: 'Which of these statements about the Australian Constitution is correct?',
-    options: [
-      'The Australian Constitution defines how Australians should live their lives',
-      'The Australian Constitution divides the power of government to allow one person, or one group, to hold all the power',
-      'The legislative, executive and judicial powers are written into the Australian Constitution',
-    ],
+    options: ['The Australian Constitution defines how Australians should live their lives', 'The Australian Constitution divides the power of government to allow one person, or one group, to hold all the power', 'The legislative, executive and judicial powers are written into the Australian Constitution'],
     correctAnswer: 2,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -622,11 +416,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 545,
     question: 'Why does the Australian Constitution divide power between three arms of government?',
-    options: [
-      'To reduce the overall government budget',
-      'To stop one person, or one group, from holding all the power',
-      'To streamline government decision-making processes',
-    ],
+    options: ['To reduce the overall government budget', 'To stop one person, or one group, from holding all the power', 'To streamline government decision-making processes'],
     correctAnswer: 1,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -636,11 +426,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 546,
     question: 'Who has the power to make and change the laws?',
-    options: [
-      'Government ministers',
-      'The Prime Minister',
-      'The Parliament',
-    ],
+    options: ['Government ministers', 'The Prime Minister', 'The Parliament'],
     correctAnswer: 2,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -650,11 +436,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 547,
     question: 'What is the legislative power?',
-    options: [
-      'The power to make laws',
-      'The power to interpret and apply the law',
-      'The power to put the laws into practice',
-    ],
+    options: ['The power to make laws', 'The power to interpret and apply the law', 'The power to put the laws into practice'],
     correctAnswer: 0,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -664,11 +446,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 548,
     question: 'Who has the power to make laws?',
-    options: [
-      'Ministers',
-      'Judges',
-      'Representatives who are elected by the people of Australia',
-    ],
+    options: ['Ministers', 'Judges', 'Representatives who are elected by the people of Australia'],
     correctAnswer: 2,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -678,11 +456,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 549,
     question: 'Which arm of government has the power to interpret and apply laws?',
-    options: [
-      'Judicial',
-      'Legislative',
-      'Executive',
-    ],
+    options: ['Judicial', 'Legislative', 'Executive'],
     correctAnswer: 0,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -692,11 +466,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 550,
     question: 'What is the Parliament made up of?',
-    options: [
-      'Courts and judges',
-      'Representatives who are elected by the people of Australia',
-      'Government ministers',
-    ],
+    options: ['Courts and judges', 'Representatives who are elected by the people of Australia', 'Government ministers'],
     correctAnswer: 1,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -706,11 +476,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 551,
     question: 'Which arm of government has the power to make and change the laws?',
-    options: [
-      'Executive',
-      'Judicial',
-      'Legislative',
-    ],
+    options: ['Executive', 'Judicial', 'Legislative'],
     correctAnswer: 2,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -720,11 +486,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 552,
     question: 'What is the executive power?',
-    options: [
-      'The power to put the laws into practice',
-      'The power to make and change the laws',
-      'The power to interpret and apply the law',
-    ],
+    options: ['The power to put the laws into practice', 'The power to make and change the laws', 'The power to interpret and apply the law'],
     correctAnswer: 0,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -734,11 +496,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 553,
     question: 'Who has the power to put the laws into practice?',
-    options: [
-      'The Prime Minister, Australian government ministers and the Governor-General',
-      'Judges',
-      'Members of Parliament',
-    ],
+    options: ['The Prime Minister, Australian government ministers and the Governor-General', 'Judges', 'Members of Parliament'],
     correctAnswer: 0,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -748,11 +506,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 554,
     question: 'What does the Executive include?',
-    options: [
-      'Australian Government ministers and His Majesty King Charles III',
-      'The Governor-General and judges',
-      'The Prime Minister, Australian government ministers and the Governor-General',
-    ],
+    options: ['Australian Government ministers and His Majesty King Charles III', 'The Governor-General and judges', 'The Prime Minister, Australian government ministers and the Governor-General'],
     correctAnswer: 2,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -760,27 +514,9 @@ export const governmentQuestions: Question[] = [
     source: 'Our Common Bond - Government and the Law',
   },
   {
-    id: 555,
-    question: 'Which arm of government has the power to put the laws into practice?',
-    options: [
-      'Executive',
-      'Legislative',
-      'Judicial',
-    ],
-    correctAnswer: 0,
-    category: 'government_and_law',
-    isValuesQuestion: false,
-    explanation: 'The executive arm of government puts laws into practice.',
-    source: 'Our Common Bond - Government and the Law',
-  },
-  {
     id: 556,
     question: 'What are ministers responsible for?',
-    options: [
-      'For all the political parties',
-      'For government departments',
-      'For Australian states and territories',
-    ],
+    options: ['For all the political parties', 'For government departments', 'For Australian states and territories'],
     correctAnswer: 1,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -790,11 +526,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 557,
     question: 'What is the judicial power?',
-    options: [
-      'The power to put the laws into practice',
-      'The power to make and change the laws',
-      'The power to interpret and apply the law',
-    ],
+    options: ['The power to put the laws into practice', 'The power to make and change the laws', 'The power to interpret and apply the law'],
     correctAnswer: 2,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -804,11 +536,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 558,
     question: 'Who has the power to interpret and apply the law?',
-    options: [
-      'Ministers',
-      'The Governor-General',
-      'Judges',
-    ],
+    options: ['Ministers', 'The Governor-General', 'Judges'],
     correctAnswer: 2,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -818,11 +546,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 559,
     question: 'Who are independent of parliament and government?',
-    options: [
-      'The Prime Minister',
-      'Courts and judges',
-      'Ministers',
-    ],
+    options: ['The Prime Minister', 'Courts and judges', 'Ministers'],
     correctAnswer: 1,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -832,11 +556,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 560,
     question: 'Which of these statements about the King of Australia is correct?',
-    options: [
-      'In Australia, the King does not have a day-to-day role in government',
-      'The King appoints the Governor-General as the Prime Minister of Australia',
-      'The King is the leader of the Australian Government',
-    ],
+    options: ['In Australia, the King does not have a day-to-day role in government', 'The King appoints the Governor-General as the Prime Minister of Australia', 'The King is the leader of the Australian Government'],
     correctAnswer: 0,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -846,11 +566,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 561,
     question: 'Which of these statements about the Governor-General is correct?',
-    options: [
-      'The Governor-General acts independently of all political parties',
-      'The Australian Prime Minister appoints the Governor-General',
-      'States do not have their own governors',
-    ],
+    options: ['The Governor-General acts independently of all political parties', 'The Australian Prime Minister appoints the Governor-General', 'States do not have their own governors'],
     correctAnswer: 0,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -861,11 +577,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 562,
     question: 'How is the Governor-General appointed?',
-    options: [
-      'The Prime Minister appoints the Governor-General, on advice from the King of Australia',
-      'The Parliament appoints the Governor-General, on advice from the Australian Prime Minister',
-      'The King appoints the Governor-General as his representative in Australia, on advice from the Australian Prime Minister',
-    ],
+    options: ['The Prime Minister appoints the Governor-General, on advice from the King of Australia', 'The Parliament appoints the Governor-General, on advice from the Australian Prime Minister', 'The King appoints the Governor-General as his representative in Australia, on advice from the Australian Prime Minister'],
     correctAnswer: 2,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -874,41 +586,9 @@ export const governmentQuestions: Question[] = [
     recallCount: 1,
   },
   {
-    id: 563,
-    question: 'In each of the states, who represents the King?',
-    options: [
-      'The Governor-General',
-      'A Governor',
-      'The Premier',
-    ],
-    correctAnswer: 1,
-    category: 'government_and_law',
-    isValuesQuestion: false,
-    explanation: 'In each state, a Governor represents the King.',
-    source: 'Our Common Bond - Government and the Law',
-  },
-  {
-    id: 564,
-    question: "What is Australia's system of government?",
-    options: [
-      'Autocracy',
-      'Republic',
-      'Parliamentary Democracy',
-    ],
-    correctAnswer: 2,
-    category: 'government_and_law',
-    isValuesQuestion: false,
-    explanation: "Australia's system of government is a parliamentary democracy.",
-    source: 'Our Common Bond - Government and the Law',
-  },
-  {
     id: 565,
     question: 'What is a constitutional monarchy?',
-    options: [
-      'A country in which a king or queen has absolute powers',
-      'A country in which a king or queen is the head of state but has to act in accordance with the constitution',
-      'A country in which a king or queen is the leader of the government',
-    ],
+    options: ['A country in which a king or queen has absolute powers', 'A country in which a king or queen is the head of state but has to act in accordance with the constitution', 'A country in which a king or queen is the leader of the government'],
     correctAnswer: 1,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -918,11 +598,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 566,
     question: 'In Australia, who is the Head of State?',
-    options: [
-      'The Prime Minister',
-      'The King of Australia',
-      'The Governor',
-    ],
+    options: ['The Prime Minister', 'The King of Australia', 'The Governor'],
     correctAnswer: 1,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -932,12 +608,8 @@ export const governmentQuestions: Question[] = [
   },
   {
     id: 567,
-    question: "Why are the King's powers delegated to the Governor-General in Australia?",
-    options: [
-      'Because the King is retired',
-      'Because Australia is too remote',
-      'Because the King does not live in Australia',
-    ],
+    question: 'Why are the King\'s powers delegated to the Governor-General in Australia?',
+    options: ['Because the King is retired', 'Because Australia is too remote', 'Because the King does not live in Australia'],
     correctAnswer: 2,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -948,39 +620,17 @@ export const governmentQuestions: Question[] = [
   {
     id: 568,
     question: 'What does the Australian system of parliamentary democracy reflect?',
-    options: [
-      'The British and North American traditions combined in a way that is uniquely Australian',
-      'The American traditions combined in a way that is uniquely British',
-      'The current British system',
-    ],
+    options: ['The British and North American traditions combined in a way that is uniquely Australian', 'The American traditions combined in a way that is uniquely British', 'The current British system'],
     correctAnswer: 0,
     category: 'government_and_law',
     isValuesQuestion: false,
-    explanation: "Australia's system reflects British and North American traditions combined in a uniquely Australian way.",
-    source: 'Our Common Bond - Government and the Law',
-  },
-  {
-    id: 569,
-    question: 'In the Australian system, who is the leader of the Australian Government?',
-    options: [
-      'The King of Australia',
-      'The Governor-General',
-      'The Prime Minister',
-    ],
-    correctAnswer: 2,
-    category: 'government_and_law',
-    isValuesQuestion: false,
-    explanation: 'The Prime Minister is the leader of the Australian Government.',
+    explanation: 'Australia\'s system reflects British and North American traditions combined in a uniquely Australian way.',
     source: 'Our Common Bond - Government and the Law',
   },
   {
     id: 570,
     question: 'Which of these is a role of the Governor-General?',
-    options: [
-      'Debating proposals for new laws in the Australian Parliament',
-      'Signing court sentences',
-      'Acting as Commander-in-Chief of the Australian Defence Force',
-    ],
+    options: ['Debating proposals for new laws in the Australian Parliament', 'Signing court sentences', 'Acting as Commander-in-Chief of the Australian Defence Force'],
     correctAnswer: 2,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -991,11 +641,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 571,
     question: 'Which of these is a role of the Governor-General?',
-    options: [
-      'Signing all Bills passed by the Australian Parliament into law',
-      'Selecting which Prime Minister is going to govern the country after an election',
-      'The appointment of the Head of State',
-    ],
+    options: ['Signing all Bills passed by the Australian Parliament into law', 'Selecting which Prime Minister is going to govern the country after an election', 'The appointment of the Head of State'],
     correctAnswer: 0,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -1006,11 +652,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 572,
     question: 'What is Royal Assent?',
-    options: [
-      'Being a member of the British royal family',
-      'Signing all Bills passed by the Australian Parliament into law',
-      'Being appointed by the King of Australia to represent him in certain official ceremonies',
-    ],
+    options: ['Being a member of the British royal family', 'Signing all Bills passed by the Australian Parliament into law', 'Being appointed by the King of Australia to represent him in certain official ceremonies'],
     correctAnswer: 1,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -1020,11 +662,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 573,
     question: 'Who signs all Bills passed by the Australian Parliament into law?',
-    options: [
-      'The Governor-General',
-      'The Prime Minister',
-      'The Senate',
-    ],
+    options: ['The Governor-General', 'The Prime Minister', 'The Senate'],
     correctAnswer: 0,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -1034,11 +672,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 574,
     question: 'What is the name of the special powers that the Governor-General can only use in specific circumstances?',
-    options: [
-      'Official powers',
-      'Royal powers',
-      'Reserve Powers',
-    ],
+    options: ['Official powers', 'Royal powers', 'Reserve Powers'],
     correctAnswer: 2,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -1048,11 +682,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 575,
     question: 'Who starts the process for a federal election?',
-    options: [
-      'The Prime Minister',
-      'The Governor-General',
-      'The Parliament',
-    ],
+    options: ['The Prime Minister', 'The Governor-General', 'The Parliament'],
     correctAnswer: 1,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -1062,11 +692,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 576,
     question: 'Who acts as Commander-in-Chief of the Australian Defence Force?',
-    options: [
-      'The Governor-General',
-      'The Senate',
-      'The Prime Minister',
-    ],
+    options: ['The Governor-General', 'The Senate', 'The Prime Minister'],
     correctAnswer: 0,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -1076,11 +702,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 577,
     question: 'Who is the representative of the Head of State in Australia?',
-    options: [
-      'The Chief Minister',
-      'The Prime Minister',
-      'The Governor-General',
-    ],
+    options: ['The Chief Minister', 'The Prime Minister', 'The Governor-General'],
     correctAnswer: 2,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -1090,11 +712,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 578,
     question: 'Who is the representative of the Head of State in each Australian state?',
-    options: [
-      'The Governor',
-      'The State Senator',
-      'The Governor-General',
-    ],
+    options: ['The Governor', 'The State Senator', 'The Governor-General'],
     correctAnswer: 0,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -1104,11 +722,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 579,
     question: 'Who is the leader of the Australian Government?',
-    options: [
-      'The Governor-General',
-      'The Prime Minister',
-      'The King of Australia',
-    ],
+    options: ['The Governor-General', 'The Prime Minister', 'The King of Australia'],
     correctAnswer: 1,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -1118,11 +732,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 580,
     question: 'Who is the leader of a state government?',
-    options: [
-      'The State Senator',
-      'The Shire President',
-      'The Premier',
-    ],
+    options: ['The State Senator', 'The Shire President', 'The Premier'],
     correctAnswer: 2,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -1130,27 +740,9 @@ export const governmentQuestions: Question[] = [
     source: 'Our Common Bond - Government and the Law',
   },
   {
-    id: 581,
-    question: 'Who is the leader of a territory government?',
-    options: [
-      'The Governor',
-      'The Chief Minister',
-      'The Premier',
-    ],
-    correctAnswer: 1,
-    category: 'government_and_law',
-    isValuesQuestion: false,
-    explanation: 'The Chief Minister is the leader of a territory government.',
-    source: 'Our Common Bond - Government and the Law',
-  },
-  {
     id: 582,
     question: 'What is a Government Minister?',
-    options: [
-      'A Member of Parliament chosen by a government leader to be responsible for an area of government',
-      'The leader of a territory government',
-      'The leader of a state government',
-    ],
+    options: ['A Member of Parliament chosen by a government leader to be responsible for an area of government', 'The leader of a territory government', 'The leader of a state government'],
     correctAnswer: 0,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -1160,11 +752,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 583,
     question: 'How are Government Ministers chosen?',
-    options: [
-      'By the King of Australia',
-      'By the people of Australia',
-      'By a government leader',
-    ],
+    options: ['By the King of Australia', 'By the people of Australia', 'By a government leader'],
     correctAnswer: 2,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -1174,11 +762,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 584,
     question: 'What are Government Ministers responsible for?',
-    options: [
-      'For a state or territory',
-      'For an area of government',
-      'For the Parliament',
-    ],
+    options: ['For a state or territory', 'For an area of government', 'For the Parliament'],
     correctAnswer: 1,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -1188,11 +772,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 585,
     question: 'What is the name of an elected representative of the people in the Australian Parliament or a state parliament?',
-    options: [
-      'Government Minister',
-      'Senator',
-      'Member of Parliament',
-    ],
+    options: ['Government Minister', 'Senator', 'Member of Parliament'],
     correctAnswer: 2,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -1202,11 +782,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 586,
     question: 'What does MP stand for?',
-    options: [
-      'Member of Parliament',
-      'Ministry of Parliament',
-      'Member of Politics',
-    ],
+    options: ['Member of Parliament', 'Ministry of Parliament', 'Member of Politics'],
     correctAnswer: 0,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -1216,11 +792,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 587,
     question: 'What is a Member of Parliament?',
-    options: [
-      'An elected representative of a state or territory in the Australian Parliament',
-      'A member of parliament chosen by a government leader to be responsible for an area of government',
-      'An elected representative of the people in the Australian Parliament or a state parliament',
-    ],
+    options: ['An elected representative of a state or territory in the Australian Parliament', 'A member of parliament chosen by a government leader to be responsible for an area of government', 'An elected representative of the people in the Australian Parliament or a state parliament'],
     correctAnswer: 2,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -1230,11 +802,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 588,
     question: 'How are Members of Parliament chosen?',
-    options: [
-      'They are appointed by the Governor-General, on the advice of the Prime Minister',
-      'They are elected by the Australian people',
-      'They are appointed by the Prime Minister, on the advice of the Governor-General',
-    ],
+    options: ['They are appointed by the Governor-General, on the advice of the Prime Minister', 'They are elected by the Australian people', 'They are appointed by the Prime Minister, on the advice of the Governor-General'],
     correctAnswer: 1,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -1244,11 +812,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 589,
     question: 'What is the name of an elected representative of a state or territory in the Australian Parliament?',
-    options: [
-      'Senator',
-      'Member of Parliament',
-      'Government Minister',
-    ],
+    options: ['Senator', 'Member of Parliament', 'Government Minister'],
     correctAnswer: 0,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -1258,11 +822,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 590,
     question: 'What is a Senator?',
-    options: [
-      'An elected representative of the Australian people in the Australian Parliament',
-      'The leader of a local government',
-      'An elected representative of a state or territory in the Australian Parliament',
-    ],
+    options: ['An elected representative of the Australian people in the Australian Parliament', 'The leader of a local government', 'An elected representative of a state or territory in the Australian Parliament'],
     correctAnswer: 2,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -1272,11 +832,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 591,
     question: 'What is the name of the leader of a local government?',
-    options: [
-      'Governor',
-      'Mayor or Shire President',
-      'Councillor',
-    ],
+    options: ['Governor', 'Mayor or Shire President', 'Councillor'],
     correctAnswer: 1,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -1287,11 +843,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 592,
     question: 'What is a Mayor or Shire President?',
-    options: [
-      'The leader of a local government',
-      'An elected representative of a state or territory in the Australian Parliament',
-      'An elected member of a local council',
-    ],
+    options: ['The leader of a local government', 'An elected representative of a state or territory in the Australian Parliament', 'An elected member of a local council'],
     correctAnswer: 0,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -1302,11 +854,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 593,
     question: 'What is a Councillor?',
-    options: [
-      'The leader of a local government',
-      'An elected member of a local council',
-      'The leader of a local council',
-    ],
+    options: ['The leader of a local government', 'An elected member of a local council', 'The leader of a local council'],
     correctAnswer: 1,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -1316,11 +864,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 594,
     question: 'What is the name of an elected member of a local council?',
-    options: [
-      'Governor',
-      'Mayor or Shire President',
-      'Councillor',
-    ],
+    options: ['Governor', 'Mayor or Shire President', 'Councillor'],
     correctAnswer: 2,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -1330,11 +874,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 595,
     question: 'Which of the following is also an official name for the Australian government?',
-    options: [
-      'Her Majesty Government',
-      'Commonwealth Government',
-      'Royal Government',
-    ],
+    options: ['Her Majesty Government', 'Commonwealth Government', 'Royal Government'],
     correctAnswer: 1,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -1342,27 +882,9 @@ export const governmentQuestions: Question[] = [
     source: 'Our Common Bond - Government and the Law',
   },
   {
-    id: 596,
-    question: 'Which of the following is also an official name for the Australian government?',
-    options: [
-      'Federal Government',
-      'Constitutional Government',
-      'Federation Government',
-    ],
-    correctAnswer: 0,
-    category: 'government_and_law',
-    isValuesQuestion: false,
-    explanation: 'The Australian government is also officially known as the Federal Government.',
-    source: 'Our Common Bond - Government and the Law',
-  },
-  {
     id: 597,
     question: 'How many Houses does the Australian Parliament have?',
-    options: [
-      '3',
-      '2',
-      '1',
-    ],
+    options: ['3', '2', '1'],
     correctAnswer: 1,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -1373,11 +895,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 598,
     question: 'What are the names of the Australian Houses of Parliament?',
-    options: [
-      'The House of Representatives and the Federal House',
-      'The Senate and the Royal House',
-      'The House of Representatives and the Senate',
-    ],
+    options: ['The House of Representatives and the Federal House', 'The Senate and the Royal House', 'The House of Representatives and the Senate'],
     correctAnswer: 2,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -1387,11 +905,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 599,
     question: 'Who elects the members of the Australian Houses of Parliament?',
-    options: [
-      'The Australian people',
-      'The Governor-General',
-      'The Prime Minister',
-    ],
+    options: ['The Australian people', 'The Governor-General', 'The Prime Minister'],
     correctAnswer: 0,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -1401,11 +915,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 600,
     question: 'When are members of the Australian Houses of Parliament elected?',
-    options: [
-      'At municipal elections',
-      'At federal elections',
-      'At state or territory elections',
-    ],
+    options: ['At municipal elections', 'At federal elections', 'At state or territory elections'],
     correctAnswer: 1,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -1415,11 +925,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 601,
     question: 'When you vote in a federal election, who do you usually elect?',
-    options: [
-      'The Government ministers',
-      'The Governors',
-      'Members of the House of Representatives and members of the Senate',
-    ],
+    options: ['The Government ministers', 'The Governors', 'Members of the House of Representatives and members of the Senate'],
     correctAnswer: 2,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -1429,11 +935,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 602,
     question: 'The House of Representatives belongs to which government body?',
-    options: [
-      'The Australian Parliament',
-      'The Australian Congress',
-      'The Australian Upper House',
-    ],
+    options: ['The Australian Parliament', 'The Australian Congress', 'The Australian Upper House'],
     correctAnswer: 0,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -1443,11 +945,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 603,
     question: 'Which of the following is an alternate name for the House of Representatives?',
-    options: [
-      'The Upper House',
-      'The Lower House',
-      "The King's House",
-    ],
+    options: ['The Upper House', 'The Lower House', 'The King\'s House'],
     correctAnswer: 1,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -1457,11 +955,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 604,
     question: 'Into what kind of electorates is Australia divided?',
-    options: [
-      'Into state or territory electorates',
-      'Into municipal electorates',
-      'Into federal electorates',
-    ],
+    options: ['Into state or territory electorates', 'Into municipal electorates', 'Into federal electorates'],
     correctAnswer: 2,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -1471,11 +965,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 605,
     question: 'Who represents Australians in the House of Representatives?',
-    options: [
-      'Senators',
-      'Members of Parliament',
-      'Premiers',
-    ],
+    options: ['Senators', 'Members of Parliament', 'Premiers'],
     correctAnswer: 1,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -1485,11 +975,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 606,
     question: 'What is the number of MPs for each state and territory based on?',
-    options: [
-      'On the number of people in that state or territory',
-      'On the wealth of its population',
-      'On the size of that state or territory',
-    ],
+    options: ['On the number of people in that state or territory', 'On the wealth of its population', 'On the size of that state or territory'],
     correctAnswer: 0,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -1499,25 +985,17 @@ export const governmentQuestions: Question[] = [
   {
     id: 607,
     question: 'How many members are elected to the House of Representatives?',
-    options: [
-      'Over 100',
-      'Over 150',
-      'Over 50',
-    ],
-    correctAnswer: 1,
+    options: ['150', '76', '100'],
+    correctAnswer: 0,
     category: 'government_and_law',
     isValuesQuestion: false,
-    explanation: 'Over 150 members are elected to the House of Representatives.',
+    explanation: 'There are 150 members of the House of Representatives, each elected to represent one of Australia\'s 150 electorates.',
     source: 'Our Common Bond - Government and the Law',
   },
   {
     id: 608,
     question: 'How do the House of Representatives come up with new laws or changes to existing laws?',
-    options: [
-      'They consider, debate and vote',
-      'They vote without debating',
-      'They automatically approve all decisions made by the Prime Minister',
-    ],
+    options: ['They consider, debate and vote', 'They vote without debating', 'They automatically approve all decisions made by the Prime Minister'],
     correctAnswer: 0,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -1527,11 +1005,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 609,
     question: 'What do members of the House of Representatives discuss?',
-    options: [
-      'Local community services',
-      'Matters of national importance',
-      'Hospitals and health services',
-    ],
+    options: ['Local community services', 'Matters of national importance', 'Hospitals and health services'],
     correctAnswer: 1,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -1541,11 +1015,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 610,
     question: 'Which of the following is another name for the Senate?',
-    options: [
-      'The Upper House',
-      'The House of Debate',
-      "The People's House",
-    ],
+    options: ['The Upper House', 'The House of Debate', 'The People\'s House'],
     correctAnswer: 0,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -1556,11 +1026,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 611,
     question: 'How are Senators chosen?',
-    options: [
-      'Appointed by the Governors',
-      'Elected by voters in each state',
-      'Appointed by the House of Representatives',
-    ],
+    options: ['Appointed by the Governors', 'Elected by voters in each state', 'Appointed by the House of Representatives'],
     correctAnswer: 1,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -1570,11 +1036,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 612,
     question: 'How are the states represented in the Senate?',
-    options: [
-      'Equally, regardless of their size or population',
-      'Based on their population',
-      'Based on their size',
-    ],
+    options: ['Equally, regardless of their size or population', 'Based on their population', 'Based on their size'],
     correctAnswer: 0,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -1584,11 +1046,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 613,
     question: 'How many senators are there in total in the Australian Parliament?',
-    options: [
-      '76',
-      '150',
-      '12',
-    ],
+    options: ['76', '150', '12'],
     correctAnswer: 0,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -1598,11 +1056,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 614,
     question: 'How many senators from each state are there in the Senate?',
-    options: [
-      '76',
-      '150',
-      '12',
-    ],
+    options: ['76', '150', '12'],
     correctAnswer: 2,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -1612,11 +1066,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 615,
     question: 'How many senators from each territory are there in the Senate?',
-    options: [
-      '4',
-      '2',
-      '12',
-    ],
+    options: ['4', '2', '12'],
     correctAnswer: 1,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -1627,11 +1077,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 616,
     question: 'How many senators does each territory nominate to the Australian Parliament?',
-    options: [
-      '4',
-      '2',
-      '12',
-    ],
+    options: ['4', '2', '12'],
     correctAnswer: 1,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -1641,11 +1087,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 617,
     question: 'What is the name of the representatives in the Senate?',
-    options: [
-      'Member of Parliament',
-      'Senators',
-      'Governors',
-    ],
+    options: ['Member of Parliament', 'Senators', 'Governors'],
     correctAnswer: 1,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -1655,11 +1097,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 618,
     question: 'How do Senators come up with new laws or changes to existing laws?',
-    options: [
-      'They consider, debate and vote',
-      'They vote without debating',
-      'They automatically approve all decisions made by the Prime Minister',
-    ],
+    options: ['They consider, debate and vote', 'They vote without debating', 'They automatically approve all decisions made by the Prime Minister'],
     correctAnswer: 0,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -1669,11 +1107,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 619,
     question: 'What do members of the Senate discuss?',
-    options: [
-      'Local community services',
-      'Matters of national importance',
-      'Hospitals and health services',
-    ],
+    options: ['Local community services', 'Matters of national importance', 'Hospitals and health services'],
     correctAnswer: 1,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -1683,11 +1117,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 620,
     question: 'Which of these statements about Australian states is correct?',
-    options: [
-      'Each state has its own army',
-      'Each state has its own constitution',
-      'States do not have rights recognised by the Constitution',
-    ],
+    options: ['Each state has its own army', 'Each state has its own constitution', 'States do not have rights recognised by the Constitution'],
     correctAnswer: 1,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -1697,11 +1127,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 621,
     question: 'Where are state and territory governments based?',
-    options: [
-      'In Canberra',
-      'In Sydney',
-      'In their capital cities',
-    ],
+    options: ['In Canberra', 'In Sydney', 'In their capital cities'],
     correctAnswer: 2,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -1709,27 +1135,9 @@ export const governmentQuestions: Question[] = [
     source: 'Our Common Bond - Government and the Law',
   },
   {
-    id: 9024,
-    question: 'What is the name of the leader of a state government?',
-    options: [
-      'Governor',
-      'Premier',
-      'Chief Minister',
-    ],
-    correctAnswer: 1,
-    category: 'government_and_law',
-    isValuesQuestion: false,
-    explanation: 'The leader of a state government is called the Premier.',
-    source: 'Our Common Bond - Government and the Law',
-  },
-  {
     id: 622,
     question: 'What is the name of the leader of a territory government?',
-    options: [
-      'Governor',
-      'Premier',
-      'Chief Minister',
-    ],
+    options: ['Governor', 'Premier', 'Chief Minister'],
     correctAnswer: 2,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -1739,11 +1147,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 623,
     question: 'How do state governments operate?',
-    options: [
-      'In a similar way to the Australian Government',
-      'In a different way to the Australian Government',
-      'Completely independently from the Australian Government',
-    ],
+    options: ['In a similar way to the Australian Government', 'In a different way to the Australian Government', 'Completely independently from the Australian Government'],
     correctAnswer: 0,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -1753,11 +1157,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 624,
     question: 'Who represents the King of Australia in each state?',
-    options: [
-      'A Premier',
-      'A Governor',
-      'A Governor-General',
-    ],
+    options: ['A Premier', 'A Governor', 'A Governor-General'],
     correctAnswer: 1,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -1767,11 +1167,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 625,
     question: 'Who represents the King of Australia in the Northern Territory?',
-    options: [
-      'A Governor',
-      'A Chief Minister',
-      'An Administrator',
-    ],
+    options: ['A Governor', 'A Chief Minister', 'An Administrator'],
     correctAnswer: 2,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -1781,11 +1177,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 626,
     question: 'In the Northern Territory, how is the Administrator chosen?',
-    options: [
-      'Appointed by the Chief Minister',
-      'Appointed by the Governor-General',
-      'Appointed by the Governor',
-    ],
+    options: ['Appointed by the Chief Minister', 'Appointed by the Governor-General', 'Appointed by the Governor'],
     correctAnswer: 1,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -1795,11 +1187,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 627,
     question: 'What are the roles and responsibilities of an Administrator?',
-    options: [
-      'Similar to those of a state Governor',
-      'Similar to those of a state Premier',
-      'Similar to those of a state Councillor',
-    ],
+    options: ['Similar to those of a state Governor', 'Similar to those of a state Premier', 'Similar to those of a state Councillor'],
     correctAnswer: 0,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -1809,11 +1197,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 628,
     question: 'Which of these statements about states and territories is correct?',
-    options: [
-      'States and self-governing territories have the power to pass laws in their own right',
-      'States have rights recognised by the Constitution while territories do not',
-      'Self-governing territory laws cannot be altered or revoked by the Australian Government',
-    ],
+    options: ['States and self-governing territories have the power to pass laws in their own right', 'States have rights recognised by the Constitution while territories do not', 'Self-governing territory laws cannot be altered or revoked by the Australian Government'],
     correctAnswer: 0,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -1823,11 +1207,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 629,
     question: 'How are the states and the Northern Territory officially divided?',
-    options: [
-      'Into local economic areas',
-      'Into local taxation areas',
-      'Into local government areas',
-    ],
+    options: ['Into local economic areas', 'Into local taxation areas', 'Into local government areas'],
     correctAnswer: 2,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -1837,11 +1217,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 630,
     question: 'Which of the following is an example of a local government area?',
-    options: [
-      'Shire',
-      'State',
-      'Territory',
-    ],
+    options: ['Shire', 'State', 'Territory'],
     correctAnswer: 0,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -1851,11 +1227,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 631,
     question: 'Which of these statements about local government is correct?',
-    options: [
-      'Administrators in each local government area appoint the local councilors',
-      'Each area does not have its own local council',
-      'Councils are responsible for planning and delivering services to their local community',
-    ],
+    options: ['Administrators in each local government area appoint the local councilors', 'Each area does not have its own local council', 'Councils are responsible for planning and delivering services to their local community'],
     correctAnswer: 2,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -1865,11 +1237,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 632,
     question: 'Which of the following is a responsibility of the Australian Government?',
-    options: [
-      'Taxation',
-      'Street signs and traffic controls',
-      'Hospitals and health services',
-    ],
+    options: ['Taxation', 'Street signs and traffic controls', 'Hospitals and health services'],
     correctAnswer: 0,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -1879,11 +1247,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 633,
     question: 'Which of the following is a responsibility of the state and territory governments?',
-    options: [
-      'Hospitals and health services',
-      'Street signs and traffic controls',
-      'Taxation',
-    ],
+    options: ['Hospitals and health services', 'Street signs and traffic controls', 'Taxation'],
     correctAnswer: 0,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -1893,11 +1257,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 634,
     question: 'Which of the following is a responsibility of the local governments (and the Australian Capital Territory Government)?',
-    options: [
-      'Street signs, traffic controls',
-      'Public transport',
-      'Employment assistance',
-    ],
+    options: ['Street signs, traffic controls', 'Public transport', 'Employment assistance'],
     correctAnswer: 0,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -1907,11 +1267,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 635,
     question: 'Which of the following is a responsibility of the local governments (and the Australian Capital Territory Government)?',
-    options: [
-      'Police and ambulance services',
-      'Roads and railways',
-      'Social planning',
-    ],
+    options: ['Police and ambulance services', 'Roads and railways', 'Social planning'],
     correctAnswer: 2,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -1921,11 +1277,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 636,
     question: 'Which responsibilities are shared by all levels of government?',
-    options: [
-      'All responsibilities',
-      'Generally each level of government provides different services',
-      'Responsibilities never overlap',
-    ],
+    options: ['All responsibilities', 'Generally each level of government provides different services', 'Responsibilities never overlap'],
     correctAnswer: 1,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -1936,11 +1288,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 637,
     question: 'What is a political party?',
-    options: [
-      'A coalition of parliamentarians called the Opposition',
-      'A group of people who share similar ideas about how a country should be governed',
-      'A national celebration sponsored by a political group',
-    ],
+    options: ['A coalition of parliamentarians called the Opposition', 'A group of people who share similar ideas about how a country should be governed', 'A national celebration sponsored by a political group'],
     correctAnswer: 1,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -1950,25 +1298,17 @@ export const governmentQuestions: Question[] = [
   {
     id: 638,
     question: 'What do members of a political party do?',
-    options: [
-      'They sign all bills passed by the Australian Parliament into law',
-      'They perform ceremonial duties',
-      "They work together to have the party's ideas turned into laws",
-    ],
+    options: ['They sign all bills passed by the Australian Parliament into law', 'They perform ceremonial duties', 'They work together to have the party\'s ideas turned into laws'],
     correctAnswer: 2,
     category: 'government_and_law',
     isValuesQuestion: false,
-    explanation: "Political party members work together to have their party's ideas turned into laws.",
+    explanation: 'Political party members work together to have their party\'s ideas turned into laws.',
     source: 'Our Common Bond - Government and the Law',
   },
   {
     id: 639,
     question: 'Which of the following is one of the main political parties in Australia?',
-    options: [
-      'The Democratic Party of Australia',
-      'The Australian Conservative Party',
-      'The Liberal Party of Australia',
-    ],
+    options: ['The Democratic Party of Australia', 'The Australian Conservative Party', 'The Liberal Party of Australia'],
     correctAnswer: 2,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -1978,11 +1318,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 640,
     question: 'Which of the following is one of the main political parties in Australia?',
-    options: [
-      'The Nationals',
-      'The Federal Party of Australia',
-      'The Ecology Party of Australia',
-    ],
+    options: ['The Nationals', 'The Federal Party of Australia', 'The Ecology Party of Australia'],
     correctAnswer: 0,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -1992,11 +1328,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 641,
     question: 'In Australia, how do you call parliamentarians who do not belong to any political party?',
-    options: [
-      "The 'opposition'",
-      "The 'independents'",
-      "The 'coalition'",
-    ],
+    options: ['The \'opposition\'', 'The \'independents\'', 'The \'coalition\''],
     correctAnswer: 1,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -2005,12 +1337,8 @@ export const governmentQuestions: Question[] = [
   },
   {
     id: 642,
-    question: "In Australian politics, who are the 'independents'?",
-    options: [
-      'Members of a political party',
-      'Members of parliament who can pass any law independently',
-      'Members of parliament who do not belong to any political party',
-    ],
+    question: 'In Australian politics, who are the \'independents\'?',
+    options: ['Members of a political party', 'Members of parliament who can pass any law independently', 'Members of parliament who do not belong to any political party'],
     correctAnswer: 2,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -2020,11 +1348,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 643,
     question: 'In Australia, who is free to join a political party?',
-    options: [
-      'Australians who own a property',
-      'Anyone',
-      'Australians born in Australia',
-    ],
+    options: ['Australians who own a property', 'Anyone', 'Australians born in Australia'],
     correctAnswer: 1,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -2034,11 +1358,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 644,
     question: 'How is the Australian Government formed?',
-    options: [
-      'The Governor-General appoints the Australian government',
-      'After a federal election, the Australian Government is generally formed by the Ministers with the majority of votes',
-      'After a federal election, the Australian Government is generally formed by the party or coalition of parties with the majority of members in the House of Representatives',
-    ],
+    options: ['The Governor-General appoints the Australian government', 'After a federal election, the Australian Government is generally formed by the Ministers with the majority of votes', 'After a federal election, the Australian Government is generally formed by the party or coalition of parties with the majority of members in the House of Representatives'],
     correctAnswer: 2,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -2048,11 +1368,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 645,
     question: 'Who becomes the leader of the Australian Government?',
-    options: [
-      'The leader of the party or coalition of parties with the majority of members in the House of Representatives',
-      'The Prime Minister with the majority of the votes',
-      'The King of Australia appoints the leader of the government',
-    ],
+    options: ['The leader of the party or coalition of parties with the majority of members in the House of Representatives', 'The Prime Minister with the majority of the votes', 'The King of Australia appoints the leader of the government'],
     correctAnswer: 0,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -2062,11 +1378,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 646,
     question: 'In Australian politics, what is known as the Opposition?',
-    options: [
-      'The political party or coalition of parties with the majority of members in the House of Representatives',
-      'The party or coalition of parties with the second largest number of members in the House of Representatives',
-      'A political party whose views oppose those of the party in power',
-    ],
+    options: ['The political party or coalition of parties with the majority of members in the House of Representatives', 'The party or coalition of parties with the second largest number of members in the House of Representatives', 'A political party whose views oppose those of the party in power'],
     correctAnswer: 1,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -2076,11 +1388,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 647,
     question: 'What is the name of the party or coalition of parties with the second largest number of members in the House of Representatives?',
-    options: [
-      'The Minority',
-      'The Secondary',
-      'The Opposition',
-    ],
+    options: ['The Minority', 'The Secondary', 'The Opposition'],
     correctAnswer: 2,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -2090,11 +1398,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 648,
     question: 'Who recommends members of the House of Representatives or Senators to become ministers?',
-    options: [
-      'The Prime Minister',
-      'The Governor-General',
-      'The King of Australia',
-    ],
+    options: ['The Prime Minister', 'The Governor-General', 'The King of Australia'],
     correctAnswer: 0,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -2104,11 +1408,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 649,
     question: 'Who approves the appointment of the Prime Minister and ministers?',
-    options: [
-      'The Senate',
-      'The House of Representatives',
-      'The Governor-General',
-    ],
+    options: ['The Senate', 'The House of Representatives', 'The Governor-General'],
     correctAnswer: 2,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -2116,27 +1416,9 @@ export const governmentQuestions: Question[] = [
     source: 'Our Common Bond - Government and the Law',
   },
   {
-    id: 650,
-    question: 'What are government ministers responsible for?',
-    options: [
-      'Interpreting and applying the law',
-      'An area of government',
-      'Signing all Bills passed by the Australian Parliament into law',
-    ],
-    correctAnswer: 1,
-    category: 'government_and_law',
-    isValuesQuestion: false,
-    explanation: 'Government ministers are each responsible for a specific area of government (portfolio).',
-    source: 'Our Common Bond - Government and the Law',
-  },
-  {
     id: 651,
     question: 'In the Australian Government, what is called a portfolio?',
-    options: [
-      'The key decision making body of government',
-      'A proposal for a new law or a change to the law',
-      'The area of government a minister is responsible for',
-    ],
+    options: ['The key decision making body of government', 'A proposal for a new law or a change to the law', 'The area of government a minister is responsible for'],
     correctAnswer: 2,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -2146,11 +1428,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 652,
     question: 'In the Australian Government, who makes up the Cabinet?',
-    options: [
-      'Ministers with the most important portfolios',
-      'All the Governors and Administrators',
-      'The Prime Minister and the House of Representatives',
-    ],
+    options: ['Ministers with the most important portfolios', 'All the Governors and Administrators', 'The Prime Minister and the House of Representatives'],
     correctAnswer: 0,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -2160,11 +1438,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 653,
     question: 'In the Australian Government, what is the Cabinet?',
-    options: [
-      'The House of Representatives',
-      'The High Court of Australia',
-      'The key decision making body of government',
-    ],
+    options: ['The House of Representatives', 'The High Court of Australia', 'The key decision making body of government'],
     correctAnswer: 2,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -2172,27 +1446,9 @@ export const governmentQuestions: Question[] = [
     source: 'Our Common Bond - Government and the Law',
   },
   {
-    id: 654,
-    question: 'In Australia, who has the power to make or change laws to benefit the nation?',
-    options: [
-      'The High Court of Australia',
-      'The Australian Parliament',
-      'The King of Australia',
-    ],
-    correctAnswer: 1,
-    category: 'government_and_law',
-    isValuesQuestion: false,
-    explanation: 'The Australian Parliament has the power to make or change laws for the benefit of the nation.',
-    source: 'Our Common Bond - Government and the Law',
-  },
-  {
     id: 655,
     question: 'In Australian politics, what is a Bill?',
-    options: [
-      'A proposal to introduce a new law or change an existing one',
-      'A special Parliament meeting',
-      'A special currency reserved for the members of Parliament',
-    ],
+    options: ['A proposal to introduce a new law or change an existing one', 'A special Parliament meeting', 'A special currency reserved for the members of Parliament'],
     correctAnswer: 0,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -2201,26 +1457,18 @@ export const governmentQuestions: Question[] = [
   },
   {
     id: 656,
-    question: 'How many steps does a Bill have to go through to become a law?',
-    options: [
-      '3',
-      '5',
-      '4',
-    ],
-    correctAnswer: 2,
+    question: 'What is the final step for a Bill to become a law in Australia?',
+    options: ['It receives Royal Assent from the Governor-General', 'It is approved in a referendum', 'It is signed by the Prime Minister'],
+    correctAnswer: 0,
     category: 'government_and_law',
     isValuesQuestion: false,
-    explanation: 'A Bill goes through 4 steps to become a law: proposal, debate in both Houses, and Royal Assent.',
+    explanation: 'After a Bill has been passed by both Houses of the Australian Parliament, it receives Royal Assent from the Governor-General and becomes law.',
     source: 'Our Common Bond - Government and the Law',
   },
   {
     id: 657,
     question: 'In the Australian government, who can propose to introduce a new law or change an existing one?',
-    options: [
-      'Only the Prime Minister',
-      'A member of the Australian Parliament',
-      'Only the Governor',
-    ],
+    options: ['Only the Prime Minister', 'A member of the Australian Parliament', 'Only the Governor'],
     correctAnswer: 1,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -2230,11 +1478,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 658,
     question: 'What happens immediately after a member of the Australian Parliament proposes to introduce a new law or change an existing one?',
-    options: [
-      'The proposal goes to the Governor-General',
-      'The proposal becomes a Royal Assent',
-      'The House of Representatives and the Senate consider, debate and vote on whether they agree with the Bill',
-    ],
+    options: ['The proposal goes to the Governor-General', 'The proposal becomes a Royal Assent', 'The House of Representatives and the Senate consider, debate and vote on whether they agree with the Bill'],
     correctAnswer: 2,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -2244,11 +1488,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 659,
     question: 'In the Australian government, who considers, debates and votes on whether they agree with a Bill?',
-    options: [
-      'The Governors',
-      'The House of Representatives and the Senate',
-      'The Prime Minister and the Ministers',
-    ],
+    options: ['The Governors', 'The House of Representatives and the Senate', 'The Prime Minister and the Ministers'],
     correctAnswer: 1,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -2258,11 +1498,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 660,
     question: 'When can a Bill go to the Governor-General?',
-    options: [
-      'If the majority of members in each House of Parliament agree to the Bill',
-      'If the Prime Minister agrees to the Bill',
-      'If the King of Australia gives his Royal Assent',
-    ],
+    options: ['If the majority of members in each House of Parliament agree to the Bill', 'If the Prime Minister agrees to the Bill', 'If the King of Australia gives his Royal Assent'],
     correctAnswer: 0,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -2272,11 +1508,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 661,
     question: 'What happens to a Bill once the majority of members in each House of Parliament agree to it?',
-    options: [
-      'It goes to the King of Australia',
-      'It becomes a law',
-      'It goes to the Governor-General',
-    ],
+    options: ['It goes to the King of Australia', 'It becomes a law', 'It goes to the Governor-General'],
     correctAnswer: 2,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -2286,11 +1518,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 662,
     question: 'When does a Bill become a law?',
-    options: [
-      'When the King of Australia signs it',
-      'When the Governor-General signs it',
-      'When the majority of members in each House of Parliament agree to the Bill',
-    ],
+    options: ['When the King of Australia signs it', 'When the Governor-General signs it', 'When the majority of members in each House of Parliament agree to the Bill'],
     correctAnswer: 1,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -2299,12 +1527,8 @@ export const governmentQuestions: Question[] = [
   },
   {
     id: 663,
-    question: "In Australian politics, what is called 'Royal Assent'?",
-    options: [
-      'When the Governor-General signs a Bill so that it becomes law',
-      'When His Majesty King Charles III makes an official visit to Australia',
-      'When the King of Australia appoints the Governor-General',
-    ],
+    question: 'In Australian politics, what is called \'Royal Assent\'?',
+    options: ['When the Governor-General signs a Bill so that it becomes law', 'When His Majesty King Charles III makes an official visit to Australia', 'When the King of Australia appoints the Governor-General'],
     correctAnswer: 0,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -2314,11 +1538,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 664,
     question: 'Which of these statements about the courts in Australia is correct?',
-    options: [
-      'The courts in Australia are not independent',
-      'A court will decide if a person has or has not broken the law and decide the penalty',
-      'Courts do not have to base their decision on the evidence before them',
-    ],
+    options: ['The courts in Australia are not independent', 'A court will decide if a person has or has not broken the law and decide the penalty', 'Courts do not have to base their decision on the evidence before them'],
     correctAnswer: 1,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -2328,11 +1548,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 665,
     question: 'What can the courts base their decision on?',
-    options: [
-      'The evidence before them',
-      "On the person's religious or political affiliation",
-      "On the judge's personal opinion",
-    ],
+    options: ['The evidence before them', 'On the person\'s religious or political affiliation', 'On the judge\'s personal opinion'],
     correctAnswer: 0,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -2342,11 +1558,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 666,
     question: 'In Australia, who is the highest authority in the court?',
-    options: [
-      'The Governor',
-      'The police',
-      'The judge or magistrate',
-    ],
+    options: ['The Governor', 'The police', 'The judge or magistrate'],
     correctAnswer: 2,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -2356,11 +1568,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 667,
     question: 'In Australia, who will decide if a person has or has not broken the law and decide the penalty?',
-    options: [
-      'A court',
-      'A lawyer',
-      'The police',
-    ],
+    options: ['A court', 'A lawyer', 'The police'],
     correctAnswer: 0,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -2370,11 +1578,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 668,
     question: 'Which of these statements about judges and magistrates is correct?',
-    options: [
-      'Judges and magistrates are elected by the Australian People',
-      'Judges and magistrates are independent and no one can tell them what to decide',
-      'The government can take their jobs away if it disagrees with their decisions',
-    ],
+    options: ['Judges and magistrates are elected by the Australian People', 'Judges and magistrates are independent and no one can tell them what to decide', 'The government can take their jobs away if it disagrees with their decisions'],
     correctAnswer: 1,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -2384,11 +1588,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 669,
     question: 'Who appoints judges and magistrates in Australia?',
-    options: [
-      'The Prime Minister',
-      'The Government',
-      'The Governor',
-    ],
+    options: ['The Prime Minister', 'The Government', 'The Governor'],
     correctAnswer: 1,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -2397,12 +1597,8 @@ export const governmentQuestions: Question[] = [
   },
   {
     id: 670,
-    question: "Which of these statements about Australia's court system is correct?",
-    options: [
-      'Not every person has the right to be represented by a lawyer in court',
-      'A jury is a group of lawyers and prosecutors appointed by the judge',
-      'People are considered innocent until they are found guilty in a court',
-    ],
+    question: 'Which of these statements about Australia\'s court system is correct?',
+    options: ['Not every person has the right to be represented by a lawyer in court', 'A jury is a group of lawyers and prosecutors appointed by the judge', 'People are considered innocent until they are found guilty in a court'],
     correctAnswer: 2,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -2411,12 +1607,8 @@ export const governmentQuestions: Question[] = [
   },
   {
     id: 671,
-    question: "In Australia's court system, who has the right to be represented by a lawyer in court?",
-    options: [
-      'No one',
-      'Every one',
-      'Only a person involved in a criminal trial',
-    ],
+    question: 'In Australia\'s court system, who has the right to be represented by a lawyer in court?',
+    options: ['No one', 'Every one', 'Only a person involved in a criminal trial'],
     correctAnswer: 1,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -2426,11 +1618,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 672,
     question: 'What will a court use in some cases to decide if a person has broken the law?',
-    options: [
-      'The police',
-      'A Crown prosecutor',
-      'A jury',
-    ],
+    options: ['The police', 'A Crown prosecutor', 'A jury'],
     correctAnswer: 2,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -2439,27 +1627,19 @@ export const governmentQuestions: Question[] = [
   },
   {
     id: 673,
-    question: "In Australia's court system, what is the role of a jury?",
-    options: [
-      'To decide in court if a person is innocent or guilty',
-      'To maintain peace and order in the court room',
-      'To decide the penalty',
-    ],
+    question: 'In Australia\'s court system, what is the role of a jury?',
+    options: ['To decide in court if a person is innocent or guilty', 'To maintain peace and order in the court room', 'To decide the penalty'],
     correctAnswer: 0,
     category: 'government_and_law',
     isValuesQuestion: false,
-    explanation: "A jury's role is to decide whether a person is innocent or guilty.",
+    explanation: 'A jury\'s role is to decide whether a person is innocent or guilty.',
     source: 'Our Common Bond - Government and the Law',
     recallCount: 1,
   },
   {
     id: 674,
-    question: "In Australia's court system, who forms a jury?",
-    options: [
-      'A group of ordinary Australian citizens randomly chosen from the general population',
-      'Judges and magistrates',
-      'Special members of the police force',
-    ],
+    question: 'In Australia\'s court system, who forms a jury?',
+    options: ['A group of ordinary Australian citizens randomly chosen from the general population', 'Judges and magistrates', 'Special members of the police force'],
     correctAnswer: 0,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -2468,12 +1648,8 @@ export const governmentQuestions: Question[] = [
   },
   {
     id: 675,
-    question: "In Australia's court system, who explains the law to the jury?",
-    options: [
-      'The Crown prosecutor',
-      "The defendant's lawyer",
-      'The judge',
-    ],
+    question: 'In Australia\'s court system, who explains the law to the jury?',
+    options: ['The Crown prosecutor', 'The defendant\'s lawyer', 'The judge'],
     correctAnswer: 2,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -2483,11 +1659,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 676,
     question: 'In a criminal trial, what happens if the jury finds a person guilty?',
-    options: [
-      'The jury decides the penalty',
-      'The judge decides the penalty',
-      "The judge has to approve the jury's decision",
-    ],
+    options: ['The jury decides the penalty', 'The judge decides the penalty', 'The judge has to approve the jury\'s decision'],
     correctAnswer: 1,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -2497,11 +1669,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 677,
     question: 'In Australia, who maintains peace and order in the community?',
-    options: [
-      'The police',
-      'Judges',
-      'Mayors',
-    ],
+    options: ['The police', 'Judges', 'Mayors'],
     correctAnswer: 0,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -2510,26 +1678,18 @@ export const governmentQuestions: Question[] = [
   },
   {
     id: 678,
-    question: "In Australia, which of the following is part of the police's job?",
-    options: [
-      'Interpret and apply the law',
-      'Make and change the law',
-      'Protect life and property',
-    ],
+    question: 'In Australia, which of the following is part of the police\'s job?',
+    options: ['Interpret and apply the law', 'Make and change the law', 'Protect life and property'],
     correctAnswer: 2,
     category: 'government_and_law',
     isValuesQuestion: false,
-    explanation: "Protecting life and property is part of the police's job.",
+    explanation: 'Protecting life and property is part of the police\'s job.',
     source: 'Our Common Bond - Government and the Law',
   },
   {
     id: 679,
     question: 'Which of these statements about Australian police is correct?',
-    options: [
-      'If the police believe that someone has broken the law, they can arrest them and bring them before a court of law',
-      'The police is not independent of the government',
-      'The police decides if a person is guilty or not',
-    ],
+    options: ['If the police believe that someone has broken the law, they can arrest them and bring them before a court of law', 'The police is not independent of the government', 'The police decides if a person is guilty or not'],
     correctAnswer: 0,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -2539,11 +1699,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 680,
     question: 'In Australia, who decides if a person is guilty or not?',
-    options: [
-      'The police',
-      'The government',
-      'The court',
-    ],
+    options: ['The police', 'The government', 'The court'],
     correctAnswer: 2,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -2553,11 +1709,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 681,
     question: 'Which of these statements about Australian police is correct?',
-    options: [
-      'The states and the Northern Territory do not have their own police forces',
-      'The police and the community have a good relationship in Australia',
-      'In Australia, it is not a crime to offer a bribe to a police officer',
-    ],
+    options: ['The states and the Northern Territory do not have their own police forces', 'The police and the community have a good relationship in Australia', 'In Australia, it is not a crime to offer a bribe to a police officer'],
     correctAnswer: 1,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -2567,11 +1719,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 682,
     question: 'What do the states and the Northern Territory police forces deal with?',
-    options: [
-      'Crimes under state and territory laws',
-      'Only road and traffic crimes',
-      'Crimes against federal laws',
-    ],
+    options: ['Crimes under state and territory laws', 'Only road and traffic crimes', 'Crimes against federal laws'],
     correctAnswer: 0,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -2580,26 +1728,18 @@ export const governmentQuestions: Question[] = [
   },
   {
     id: 683,
-    question: "What is the name of Australia's national police force?",
-    options: [
-      'The Commonwealth Federal Police',
-      'The Australian Police Force',
-      'The Australian Federal Police',
-    ],
+    question: 'What is the name of Australia\'s national police force?',
+    options: ['The Commonwealth Federal Police', 'The Australian Police Force', 'The Australian Federal Police'],
     correctAnswer: 2,
     category: 'government_and_law',
     isValuesQuestion: false,
-    explanation: "Australia's national police force is the Australian Federal Police (AFP).",
+    explanation: 'Australia\'s national police force is the Australian Federal Police (AFP).',
     source: 'Our Common Bond - Government and the Law',
   },
   {
     id: 684,
     question: 'Who is responsible for general police work in the Australian Capital Territory?',
-    options: [
-      'The Australian Federal Police',
-      'The Australian Capital Territory police force',
-      'The Australian army',
-    ],
+    options: ['The Australian Federal Police', 'The Australian Capital Territory police force', 'The Australian army'],
     correctAnswer: 0,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -2609,11 +1749,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 685,
     question: 'Who investigates crimes against federal laws?',
-    options: [
-      'The Commonwealth Police',
-      'The Australian Federal Police',
-      'The Australian National Security Force',
-    ],
+    options: ['The Commonwealth Police', 'The Australian Federal Police', 'The Australian National Security Force'],
     correctAnswer: 1,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -2623,11 +1759,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 686,
     question: 'Which of these statements about the police in Australia is correct?',
-    options: [
-      'You may, under specific circumstances, bribe the police',
-      'You can report crimes to your local police',
-      'You cannot seek assistance from your local police',
-    ],
+    options: ['You may, under specific circumstances, bribe the police', 'You can report crimes to your local police', 'You cannot seek assistance from your local police'],
     correctAnswer: 1,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -2637,11 +1769,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 687,
     question: 'When is it acceptable in Australia to offer a bribe to a police officer?',
-    options: [
-      'When the fine is beyond $1,000',
-      'Never',
-      'If you have proof of your innocence',
-    ],
+    options: ['When the fine is beyond $1,000', 'Never', 'If you have proof of your innocence'],
     correctAnswer: 1,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -2652,11 +1780,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 688,
     question: 'In Australia, what constitutes a good excuse for breaking a law?',
-    options: [
-      'There is no excuse for breaking the law',
-      'Not knowing a law',
-      'Being new to Australia',
-    ],
+    options: ['There is no excuse for breaking the law', 'Not knowing a law', 'Being new to Australia'],
     correctAnswer: 0,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -2665,12 +1789,8 @@ export const governmentQuestions: Question[] = [
   },
   {
     id: 689,
-    question: 'Sexual assault is a serious crime in Australia.',
-    options: [
-      'True',
-      'False',
-      'Only in some states',
-    ],
+    question: 'How is sexual assault treated under Australian law?',
+    options: ['It is a serious crime in all states and territories', 'It is an offence only in some states', 'It is a minor offence'],
     correctAnswer: 0,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -2680,11 +1800,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 690,
     question: 'In Australia, who has the right to experience positive and safe relationships with their families, friends and loved ones?',
-    options: [
-      'Men',
-      'People aged above the legal age of consent',
-      'Everyone',
-    ],
+    options: ['Men', 'People aged above the legal age of consent', 'Everyone'],
     correctAnswer: 2,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -2694,11 +1810,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 691,
     question: 'How is violence towards another person regarded in Australia?',
-    options: [
-      'It is illegal but accepted',
-      'It is regarded as a very serious crime',
-      'It is legal',
-    ],
+    options: ['It is illegal but accepted', 'It is regarded as a very serious crime', 'It is legal'],
     correctAnswer: 1,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -2708,11 +1820,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 692,
     question: 'What is known as domestic or family violence?',
-    options: [
-      'Violence between two rival families',
-      "Violence between the bride's family and the groom's family",
-      'Violence within the home and within marriage',
-    ],
+    options: ['Violence between two rival families', 'Violence between the bride\'s family and the groom\'s family', 'Violence within the home and within marriage'],
     correctAnswer: 2,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -2721,12 +1829,8 @@ export const governmentQuestions: Question[] = [
   },
   {
     id: 693,
-    question: "In Australia, why can't you harm your spouse?",
-    options: [
-      "Because your spouse's family can seek revenge",
-      'Because men and women are equal in Australia',
-      'Because violence towards another person is illegal in Australia, including within the home and within marriage',
-    ],
+    question: 'In Australia, why can\'t you harm your spouse?',
+    options: ['Because your spouse\'s family can seek revenge', 'Because men and women are equal in Australia', 'Because violence towards another person is illegal in Australia, including within the home and within marriage'],
     correctAnswer: 2,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -2736,11 +1840,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 694,
     question: 'Which of these statements about domestic violence in Australia is correct?',
-    options: [
-      'It is accepted for specific religious or cultural exceptions',
-      'A person who commits these crimes can go to jail, whether they are a man or a woman',
-      'Domestic violence does not include threatening children or pets',
-    ],
+    options: ['It is accepted for specific religious or cultural exceptions', 'A person who commits these crimes can go to jail, whether they are a man or a woman', 'Domestic violence does not include threatening children or pets'],
     correctAnswer: 1,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -2750,11 +1850,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 695,
     question: 'In Australia, who controls road and traffic rules?',
-    options: [
-      'The Federal Government',
-      'Local governments',
-      'State and territory governments',
-    ],
+    options: ['The Federal Government', 'Local governments', 'State and territory governments'],
     correctAnswer: 2,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -2764,11 +1860,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 696,
     question: 'What could you face for breaking traffic laws?',
-    options: [
-      'Only fines',
-      'Be fined or sent to prison',
-      'Only a suspension of your driving licence',
-    ],
+    options: ['Only fines', 'Be fined or sent to prison', 'Only a suspension of your driving licence'],
     correctAnswer: 1,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -2778,11 +1870,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 697,
     question: 'Which of the following is a condition to being allowed to drive a car in Australia?',
-    options: [
-      "You must have a driver's licence from your country of origin",
-      'The car must be registered',
-      'You must own a car',
-    ],
+    options: ['You must have a driver\'s licence from your country of origin', 'The car must be registered', 'You must own a car'],
     correctAnswer: 1,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -2792,11 +1880,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 698,
     question: 'Which of these statements about traveling in a car in Australia is correct?',
-    options: [
-      'Everybody traveling in a car must wear a seatbelt',
-      'Only people sitting at the front of the car must wear a seat belt',
-      'It is recommended, but not mandatory that babies and young children are in an approved baby car seat',
-    ],
+    options: ['Everybody traveling in a car must wear a seatbelt', 'Only people sitting at the front of the car must wear a seat belt', 'It is recommended, but not mandatory that babies and young children are in an approved baby car seat'],
     correctAnswer: 0,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -2807,11 +1891,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 699,
     question: 'Which of these statements about driving in Australia is correct?',
-    options: [
-      'Driving after taking drugs or if you are above the blood alcohol limit will be tolerated if you are on secondary roads',
-      'Traffic laws are not very strict',
-      'It is against the law to use a hand-held mobile device while driving',
-    ],
+    options: ['Driving after taking drugs or if you are above the blood alcohol limit will be tolerated if you are on secondary roads', 'Traffic laws are not very strict', 'It is against the law to use a hand-held mobile device while driving'],
     correctAnswer: 2,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -2942,11 +2022,7 @@ export const governmentQuestions: Question[] = [
   {
     id: 9025,
     question: 'How often must federal elections be held in Australia?',
-    options: [
-      'At least every 3 years',
-      'At least every 5 years',
-      'At least every 4 years',
-    ],
+    options: ['At least every 3 years', 'At least every 5 years', 'At least every 4 years'],
     correctAnswer: 0,
     category: 'government_and_law',
     isValuesQuestion: false,
@@ -2955,19 +2031,14 @@ export const governmentQuestions: Question[] = [
   },
   {
     id: 9026,
-    question: 'In what year was the referendum on the Australian Constitution held?',
-    options: [
-      '1896',
-      '1898',
-      '1900',
-    ],
+    question: 'In which year did the Australian Constitution come into effect?',
+    options: ['1898', '1901', '1911'],
     correctAnswer: 1,
     category: 'government_and_law',
     isValuesQuestion: false,
-    explanation: 'The referendum on the Australian Constitution was held in 1898, and the Constitution came into effect on 1 January 1901.',
+    explanation: 'The Australian Constitution came into effect on 1 January 1901, when the Commonwealth of Australia was formed.',
     source: 'Our Common Bond - Government and the Law',
   },
-
 ];
 
 export default governmentQuestions;

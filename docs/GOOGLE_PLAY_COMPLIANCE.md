@@ -22,7 +22,7 @@ Using keywords like **"Guaranteed"** or **"Money Back"** in the **Short Descript
 3. **Moved the Guarantee** — Relocated "Pass Guarantee" and "Refund" details to the Full Description body, where it is safer and allowed
 
 ### Short Description Updates
-- **Rewrote to be purely descriptive**: `Master the 2026 AU Citizenship Test with 5000+ Practice Questions & Mock Exams.`
+- **Rewrote to be purely descriptive**: `Master the 2026 AU Citizenship Test with 496 Practice Questions & Mock Exams.`
 - Removed all promotional/guarantee language from the 80-character summary
 - This satisfies the "store status" policy
 
