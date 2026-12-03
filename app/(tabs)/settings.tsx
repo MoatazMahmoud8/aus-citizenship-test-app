@@ -15,7 +15,9 @@ import { Ionicons } from '@expo/vector-icons';
 import Constants from 'expo-constants';
 import { Colors, Fonts, Spacing, BorderRadius, Shadows } from '../../constants/theme';
 import { getSettings, saveSettings, resetAllData, AppSettings, DEFAULT_SETTINGS } from '../../utils/storage';
+import { formatExamDate } from '../../utils/examDate';
 import RatingPrompt from '../components/RatingPrompt';
+import ExamDatePicker from '../components/ExamDatePicker';
 
 const GOOGLE_PLAY_URL =
   'https://play.google.com/store/apps/details?id=xyz.jsmglobal.ace';
@@ -27,6 +29,7 @@ const SHARE_TEXT =
 export default function SettingsScreen() {
   const [settings, setSettings] = useState<AppSettings>(DEFAULT_SETTINGS);
   const [showRating, setShowRating] = useState(false);
+  const [showExamDatePicker, setShowExamDatePicker] = useState(false);
 
   useEffect(() => {
     loadSettings();
@@ -160,6 +163,23 @@ export default function SettingsScreen() {
         <Text style={styles.fontSizeHint}>
           Applies to question, answer and study text.
         </Text>
+      </View>
+
+      {/* Your Test */}
+      <Text style={styles.sectionTitle}>Your Test</Text>
+      <View style={styles.settingsGroup}>
+        <TouchableOpacity style={styles.linkRow} onPress={() => setShowExamDatePicker(true)}>
+          <Ionicons name="calendar" size={22} color={Colors.blue} />
+          <View style={styles.linkContent}>
+            <Text style={styles.linkTitle}>Test Date</Text>
+            <Text style={styles.linkSubtitle}>
+              {settings.examDate
+                ? formatExamDate(settings.examDate)
+                : 'Not set — tap to add your test date'}
+            </Text>
+          </View>
+          <Ionicons name="chevron-forward" size={18} color={Colors.gray} />
+        </TouchableOpacity>
       </View>
 
       {/* Resources */}
@@ -302,6 +322,15 @@ export default function SettingsScreen() {
       <View style={{ height: 48 }} />
     </ScrollView>
     <RatingPrompt visible={showRating} onDismiss={() => setShowRating(false)} />
+    <ExamDatePicker
+      visible={showExamDatePicker}
+      value={settings.examDate}
+      onSave={async (date) => {
+        await updateSetting('examDate', date);
+        setShowExamDatePicker(false);
+      }}
+      onClose={() => setShowExamDatePicker(false)}
+    />
     </>
   );
 }

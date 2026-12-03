@@ -16,7 +16,13 @@ import { LinearGradient } from 'expo-linear-gradient';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { Colors, Fonts, Spacing, BorderRadius, Shadows } from '../../constants/theme';
 import { QUIZ_CONFIG } from '../../constants/types';
-import { getProgress } from '../../utils/storage';
+import { getProgress, getSettings } from '../../utils/storage';
+import {
+  getDaysUntilExam,
+  formatExamDate,
+  shouldShowPostExamCheckIn,
+} from '../../utils/examDate';
+import PostExamCheckIn from '../components/PostExamCheckIn';
 import { getQuestionCountByCategory } from '../../data/questionBank';
 
 const { width: SCREEN_WIDTH } = Dimensions.get('window');
@@ -177,21 +183,37 @@ export default function HomeScreen() {
     });
   }, []);
 
+  const [examDate, setExamDate] = useState<string | null>(null);
+  const [showExamCheckIn, setShowExamCheckIn] = useState(false);
+
+  const loadExamDate = useCallback(async () => {
+    const s = await getSettings();
+    setExamDate(s.examDate);
+    if (await shouldShowPostExamCheckIn(s.examDate)) {
+      setShowExamCheckIn(true);
+    }
+  }, []);
+
   useEffect(() => {
     loadProgress();
-  }, [loadProgress]);
+    loadExamDate();
+  }, [loadProgress, loadExamDate]);
 
   // Tabs stay mounted, so reload on focus too — otherwise the dashboard
   // shows pre-quiz stats until the app is restarted.
   useFocusEffect(
     useCallback(() => {
       loadProgress();
-    }, [loadProgress])
+      loadExamDate();
+    }, [loadProgress, loadExamDate])
   );
+
+  const daysUntilExam = examDate ? getDaysUntilExam(examDate) : null;
 
   const categoryCounts = useMemo(() => getQuestionCountByCategory(), []);
 
   return (
+    <>
     <ScrollView style={styles.container} showsVerticalScrollIndicator={false}>
       {/* ===== HERO WITH AUSTRALIAN FLAG ===== */}
       <View style={[styles.heroWrap, { paddingTop: insets.top }]}>
@@ -313,6 +335,38 @@ export default function HomeScreen() {
         </View>
       )}
 
+      {/* ===== EXAM COUNTDOWN CARD (only when a test date is set) ===== */}
+      {examDate && daysUntilExam !== null && daysUntilExam >= 0 && (
+        <View style={styles.simulationCardSection}>
+          <TouchableOpacity
+            style={styles.simulationCard}
+            onPress={() => router.push('/settings')}
+            activeOpacity={0.85}
+          >
+            <View style={styles.simulationCardContent}>
+              <View style={styles.simulationCardLeft}>
+                <View style={[styles.simulationCardIcon, { backgroundColor: Colors.lightGold }]}>
+                  <Ionicons name="calendar" size={40} color={Colors.goldDark} />
+                </View>
+                <View style={styles.simulationCardText}>
+                  <Text style={styles.simulationCardTitle}>
+                    {daysUntilExam === 0
+                      ? 'Your test is TODAY — good luck! 🍀'
+                      : daysUntilExam === 1
+                        ? 'Your test is tomorrow!'
+                        : `${daysUntilExam} days until your test`}
+                  </Text>
+                  <Text style={styles.simulationCardSubtitle}>
+                    {formatExamDate(examDate)} • Tap to change your test date
+                  </Text>
+                </View>
+              </View>
+              <Ionicons name="chevron-forward" size={24} color={Colors.goldDark} />
+            </View>
+          </TouchableOpacity>
+        </View>
+      )}
+
       {/* ===== OFFICIAL SIMULATION CARD ===== */}
       <View style={styles.simulationCardSection}>
         <TouchableOpacity 
@@ -416,6 +470,14 @@ export default function HomeScreen() {
 
       <View style={{ height: 32 }} />
     </ScrollView>
+    {examDate && (
+      <PostExamCheckIn
+        visible={showExamCheckIn}
+        examDate={examDate}
+        onClose={() => setShowExamCheckIn(false)}
+      />
+    )}
+    </>
   );
 }
 

@@ -1,14 +1,14 @@
 /**
  * Sentry crash reporting configuration.
  *
- * Setup steps:
- * 1. Sign up at https://sentry.io (free tier: 5k events/month)
- * 2. Create a new React Native project, copy your DSN
- * 3. Set SENTRY_DSN env var or paste it below
- * 4. Run: npx expo install @sentry/react-native
- * 5. Add to app.json `plugins`: ["@sentry/react-native/expo"]
- * 6. (Optional) Configure source maps with EAS Build:
- *    npx @sentry/wizard@latest -i reactNative
+ * This module is the SINGLE place Sentry is initialised. app/_layout.tsx
+ * calls initSentry() once at startup; do not call Sentry.init anywhere
+ * else — a second init can produce duplicate-init warnings and split
+ * events between two configurations.
+ *
+ * The DSN comes from app.json `extra.sentryDsn` (or the
+ * EXPO_PUBLIC_SENTRY_DSN env var). A Sentry DSN is public — it only
+ * allows sending errors, not reading data.
  */
 
 import * as Sentry from '@sentry/react-native';
@@ -29,6 +29,7 @@ export const initSentry = () => {
     dsn: SENTRY_DSN,
     debug: __DEV__,
     enabled: !__DEV__, // Only report crashes in production
+    sendDefaultPii: false, // Never attach default PII (kept from the old _layout init)
     tracesSampleRate: 0.2, // 20% of transactions for performance monitoring
     environment: __DEV__ ? 'development' : 'production',
     release: Constants.expoConfig?.version || 'unknown',

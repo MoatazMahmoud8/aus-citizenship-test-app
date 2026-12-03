@@ -275,6 +275,8 @@ export interface AppSettings {
   hapticEnabled: boolean;
   darkMode: boolean;
   fontSize: 'small' | 'medium' | 'large';
+  /** Citizenship test date as 'YYYY-MM-DD', or null when not set. */
+  examDate: string | null;
 }
 
 export const DEFAULT_SETTINGS: AppSettings = {
@@ -283,6 +285,7 @@ export const DEFAULT_SETTINGS: AppSettings = {
   hapticEnabled: true,
   darkMode: false,
   fontSize: 'medium',
+  examDate: null,
 };
 
 export async function getSettings(): Promise<AppSettings> {

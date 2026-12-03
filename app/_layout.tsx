@@ -5,19 +5,11 @@ import { useState, useEffect } from 'react';
 import { Colors, Fonts } from '../constants/theme';
 import AnimatedSplash from '../components/AnimatedSplash';
 import ErrorBoundary from '../components/ErrorBoundary';
-import * as Sentry from '@sentry/react-native';
+import { initSentry } from '../utils/sentry';
 
-// Initialize Sentry with environment variables (NOT hardcoded)
-// Sentry DSN is public (only allows sending errors, not reading data)
-const SENTRY_DSN = 'https://bcea9a1f04d519835e56e0bec8c78bcd@o4511495972126720.ingest.de.sentry.io/4511495998275664';
-
-Sentry.init({
-  dsn: SENTRY_DSN,
-  sendDefaultPii: false,
-  enableLogs: false,
-  tracesSampleRate: 0.5,
-  environment: process.env.NODE_ENV || 'production',
-});
+// Initialise Sentry exactly once, at startup. The DSN and options live in
+// utils/sentry.ts (DSN comes from app.json `extra.sentryDsn`).
+initSentry();
 
 SplashScreen.preventAutoHideAsync().catch(() => {});
 
