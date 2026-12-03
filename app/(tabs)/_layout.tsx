@@ -1,6 +1,6 @@
 import { Tabs } from 'expo-router';
 import { Ionicons } from '@expo/vector-icons';
-import { Colors } from '../../constants/theme';
+import { Colors, Fonts } from '../../constants/theme';
 import { Platform } from 'react-native';
 
 export default function TabLayout() {
@@ -17,7 +17,7 @@ export default function TabLayout() {
           height: Platform.OS === 'ios' ? 88 : 64,
         },
         tabBarLabelStyle: {
-          fontSize: 12,
+          fontSize: Fonts.sizes.xs,
           fontWeight: '600',
         },
         headerStyle: {
@@ -26,7 +26,7 @@ export default function TabLayout() {
         headerTintColor: Colors.white,
         headerTitleStyle: {
           fontWeight: 'bold',
-          fontSize: 20,
+          fontSize: Fonts.sizes.lg,
         },
         headerShadowVisible: false,
         lazy: true, // Lazy load inactive tabs for faster startup
@@ -46,7 +46,7 @@ export default function TabLayout() {
         name="study"
         options={{
           title: 'Study',
-          headerTitle: '📖 Study Guide',
+          headerTitle: 'Study Guide',
           tabBarIcon: ({ color, size }) => (
             <Ionicons name="book" size={size} color={color} />
           ),
@@ -56,7 +56,7 @@ export default function TabLayout() {
         name="practice"
         options={{
           title: 'Practice',
-          headerTitle: '✏️ Practice',
+          headerTitle: 'Practice',
           tabBarIcon: ({ color, size }) => (
             <Ionicons name="create" size={size} color={color} />
           ),
@@ -66,7 +66,7 @@ export default function TabLayout() {
         name="progress"
         options={{
           title: 'Progress',
-          headerTitle: '📊 My Progress',
+          headerTitle: 'My Progress',
           tabBarIcon: ({ color, size }) => (
             <Ionicons name="stats-chart" size={size} color={color} />
           ),
@@ -76,7 +76,7 @@ export default function TabLayout() {
         name="settings"
         options={{
           title: 'Settings',
-          headerTitle: '⚙️ Settings',
+          headerTitle: 'Settings',
           tabBarIcon: ({ color, size }) => (
             <Ionicons name="settings" size={size} color={color} />
           ),

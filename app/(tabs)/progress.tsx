@@ -6,6 +6,7 @@ import {
   ScrollView,
   RefreshControl,
 } from 'react-native';
+import { useFocusEffect } from '@react-navigation/native';
 import { Colors, Fonts, Spacing, BorderRadius, Shadows } from '../../constants/theme';
 import { UserProgress, CATEGORY_INFO, QuestionCategory, DEFAULT_PROGRESS } from '../../constants/types';
 import { getProgress, getQuizHistory } from '../../utils/storage';
@@ -20,6 +21,14 @@ export default function ProgressScreen() {
   useEffect(() => {
     loadData();
   }, []);
+
+  // Tabs stay mounted, so reload on focus too — otherwise progress and
+  // history stay stale after a quiz until the app is restarted.
+  useFocusEffect(
+    React.useCallback(() => {
+      loadData();
+    }, [])
+  );
 
   const loadData = async () => {
     const [p, h] = await Promise.all([getProgress(), getQuizHistory()]);

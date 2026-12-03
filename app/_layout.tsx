@@ -2,7 +2,7 @@ import { Stack } from 'expo-router';
 import { StatusBar } from 'expo-status-bar';
 import * as SplashScreen from 'expo-splash-screen';
 import { useState, useEffect } from 'react';
-import { Colors } from '../constants/theme';
+import { Colors, Fonts } from '../constants/theme';
 import AnimatedSplash from '../components/AnimatedSplash';
 import ErrorBoundary from '../components/ErrorBoundary';
 import * as Sentry from '@sentry/react-native';
@@ -43,7 +43,7 @@ function RootLayout() {
           headerTintColor: Colors.white,
           headerTitleStyle: {
             fontWeight: 'bold',
-            fontSize: 18,
+            fontSize: Fonts.sizes.lg,
           },
           headerShadowVisible: false,
           contentStyle: {
@@ -62,7 +62,6 @@ function RootLayout() {
             title: 'Practice Test',
             presentation: 'card',
             headerBackTitle: 'Back',
-            headerBackTitleVisible: true,
           }}
         />
         <Stack.Screen

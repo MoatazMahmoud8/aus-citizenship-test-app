@@ -30,7 +30,7 @@ interface RatingPromptProps {
 const GOOGLE_PLAY_URL =
   'https://play.google.com/store/apps/details?id=xyz.jsmglobal.ace';
 const APP_STORE_URL =
-  'https://apps.apple.com/app/ace-au-citizenship-exam/id6743394564';
+  'https://apps.apple.com/app/ace-au-citizenship-exam/id6767216706';
 const FEEDBACK_EMAIL = 'support@jsmglobal.xyz';
 const STORE_NAME = Platform.OS === 'ios' ? 'App Store' : 'Google Play';
 

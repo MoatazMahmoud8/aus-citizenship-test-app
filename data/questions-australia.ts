@@ -13,7 +13,7 @@ export const australiaQuestions: Question[] = [
   },
   {
     id: 102,
-    question: "Why is it important for you to have an understanding of Australia's community and population?",
+    question: 'Why is it important for you to have an understanding of Australia\'s community and population?',
     options: ['So you will be able to buy a house or drive a car', 'Because at the citizenship ceremony, you will be asked about Australia and its people', 'Because at the citizenship ceremony, you pledge your loyalty to Australia and its people'],
     correctAnswer: 2,
     category: 'australia_and_its_people',
@@ -23,7 +23,7 @@ export const australiaQuestions: Question[] = [
   },
   {
     id: 103,
-    question: "Who were Australia's first inhabitants?",
+    question: 'Who were Australia\'s first inhabitants?',
     options: ['Aboriginal and Maori people', 'Aboriginal and Torres Strait Islander peoples', 'British convicts and Chinese immigrants'],
     correctAnswer: 1,
     category: 'australia_and_its_people',
@@ -35,7 +35,7 @@ export const australiaQuestions: Question[] = [
   {
     id: 104,
     question: 'Who are the Indigenous cultures of Australia?',
-    options: ['Aboriginal and Torres Strait Islander peoples', "Australia's current inhabitants", 'People from mainland Australia and Tasmania'],
+    options: ['Aboriginal and Torres Strait Islander peoples', 'Australia\'s current inhabitants', 'People from mainland Australia and Tasmania'],
     correctAnswer: 0,
     category: 'australia_and_its_people',
     isValuesQuestion: false,
@@ -45,7 +45,7 @@ export const australiaQuestions: Question[] = [
   },
   {
     id: 105,
-    question: "Which of these statements about Australia's first inhabitants is correct?",
+    question: 'Which of these statements about Australia\'s first inhabitants is correct?',
     options: ['They have the oldest continuous cultures and traditions in the world', 'They arrived in Australia between 25,000 and 10,000 years ago', 'They are historically from mainland New Zealand and Melanesia'],
     correctAnswer: 0,
     category: 'australia_and_its_people',
@@ -76,7 +76,7 @@ export const australiaQuestions: Question[] = [
   },
   {
     id: 108,
-    question: "Which of these statements about Australia's Aboriginal peoples is correct?",
+    question: 'Which of these statements about Australia\'s Aboriginal peoples is correct?',
     options: ['They have age-old beliefs and traditions that do not guide them today anymore', 'They believe they are not central to the creation stories of this land', 'They believe their creation stories commence with the beginning of time'],
     correctAnswer: 2,
     category: 'australia_and_its_people',
@@ -96,17 +96,17 @@ export const australiaQuestions: Question[] = [
   },
   {
     id: 110,
-    question: 'Aboriginal and Torres Strait Islander peoples have age-old beliefs and traditions that still guide them today.',
-    options: ['True', 'False', 'Only in some regions'],
+    question: 'Do Aboriginal and Torres Strait Islander peoples still follow their age-old beliefs and traditions today?',
+    options: ['Yes — they still guide their daily lives', 'No — they were given up long ago', 'Only at public ceremonies'],
     correctAnswer: 0,
     category: 'australia_and_its_people',
     isValuesQuestion: false,
-    explanation: 'It is true that Aboriginal and Torres Strait Islander peoples have age-old beliefs and traditions that continue to guide them in their daily lives today.',
+    explanation: 'Aboriginal and Torres Strait Islander peoples have age-old beliefs and traditions that continue to guide them in their daily lives today.',
     source: 'Our Common Bond - Australia and Its People',
   },
   {
     id: 111,
-    question: "Where is Aboriginal and Torres Strait Islander peoples' deep connections with the land expressed in?",
+    question: 'Where is Aboriginal and Torres Strait Islander peoples\' deep connections with the land expressed in?',
     options: ['In their stories', 'In their art and dance', 'All of the above'],
     correctAnswer: 2,
     category: 'australia_and_its_people',
@@ -126,7 +126,7 @@ export const australiaQuestions: Question[] = [
   },
   {
     id: 113,
-    question: "What did the first 11 European ships, known as the 'First Fleet', mostly transport?",
+    question: 'What did the first 11 European ships, known as the \'First Fleet\', mostly transport?',
     options: ['Missionaries', 'Free settlers', 'Convicts'],
     correctAnswer: 2,
     category: 'australia_and_its_people',
@@ -147,7 +147,7 @@ export const australiaQuestions: Question[] = [
   {
     id: 115,
     question: 'What is the name of the first 11 convict ships that arrived from Great Britain?',
-    options: ["The 'First Fleet'", "The 'Australian Fleet'", "The 'Convict Fleet'"],
+    options: ['The \'First Fleet\'', 'The \'Australian Fleet\'', 'The \'Convict Fleet\''],
     correctAnswer: 0,
     category: 'australia_and_its_people',
     isValuesQuestion: false,
@@ -157,7 +157,7 @@ export const australiaQuestions: Question[] = [
   {
     id: 116,
     question: 'What happened in Australia on 26 January 1788?',
-    options: ['Gold was discovered', 'European settlement started', 'The colony of New South Wales was formed'],
+    options: ['Gold was discovered', 'European settlement started', 'Australia became a federation'],
     correctAnswer: 1,
     category: 'australia_and_its_people',
     isValuesQuestion: false,
@@ -226,7 +226,7 @@ export const australiaQuestions: Question[] = [
   },
   {
     id: 123,
-    question: "Who has had a major influence on Australia's history, culture and politics?",
+    question: 'Who has had a major influence on Australia\'s history, culture and politics?',
     options: ['The British and Scottish heritage', 'The British and Irish heritage', 'The British and French heritage'],
     correctAnswer: 1,
     category: 'australia_and_its_people',
@@ -257,7 +257,7 @@ export const australiaQuestions: Question[] = [
   {
     id: 126,
     question: 'What happened in Australia in 1851?',
-    options: ["A 'gold rush' began", "The 'First Fleet' arrived", "The 'Commonwealth of Australia' was formed"],
+    options: ['A \'gold rush\' began', 'The \'First Fleet\' arrived', 'The \'Commonwealth of Australia\' was formed'],
     correctAnswer: 0,
     category: 'australia_and_its_people',
     isValuesQuestion: false,
@@ -276,8 +276,8 @@ export const australiaQuestions: Question[] = [
   },
   {
     id: 128,
-    question: "Which of these statements about the 'gold rush' is correct?",
-    options: ['People from all around the world came to New South Wales and Victoria to try to make their fortunes', 'Gold was discovered in the colonies of Western Australia and Victoria', "From 1851 to 1861, Australia's population stayed the same"],
+    question: 'Which of these statements about the \'gold rush\' is correct?',
+    options: ['People from all around the world came to New South Wales and Victoria to try to make their fortunes', 'Gold was discovered in the colonies of Western Australia and Victoria', 'From 1851 to 1861, Australia\'s population stayed the same'],
     correctAnswer: 0,
     category: 'australia_and_its_people',
     isValuesQuestion: false,
@@ -318,7 +318,7 @@ export const australiaQuestions: Question[] = [
   {
     id: 132,
     question: 'What was established under the new Australian Constitution in 1901?',
-    options: ["Women's right to vote and right to be elected to Parliament", "Australia's full powers over defense and foreign affairs", "Australia's national democratic institutions"],
+    options: ['Women\'s right to vote and right to be elected to Parliament', 'Australia\'s full powers over defence and foreign affairs', 'Australia\'s national democratic institutions'],
     correctAnswer: 2,
     category: 'australia_and_its_people',
     isValuesQuestion: false,
@@ -328,7 +328,7 @@ export const australiaQuestions: Question[] = [
   },
   {
     id: 133,
-    question: "What was Australia's population in 1901?",
+    question: 'What was Australia\'s population in 1901?',
     options: ['About four million', 'About one million', 'About ten million'],
     correctAnswer: 0,
     category: 'australia_and_its_people',
@@ -368,8 +368,8 @@ export const australiaQuestions: Question[] = [
   },
   {
     id: 137,
-    question: "Which of these statements about Australia's population is correct?",
-    options: ["The diversity of Australia's population has decreased over the last two centuries", "The diversity of Australia's people is not celebrated", "Australia's diverse and prosperous society enhances its connection to the world"],
+    question: 'Which of these statements about Australia\'s population is correct?',
+    options: ['The diversity of Australia\'s population has decreased over the last two centuries', 'The diversity of Australia\'s people is not celebrated', 'Australia\'s diverse and prosperous society enhances its connection to the world'],
     correctAnswer: 2,
     category: 'australia_and_its_people',
     isValuesQuestion: false,
@@ -378,7 +378,7 @@ export const australiaQuestions: Question[] = [
   },
   {
     id: 138,
-    question: "What is Australia's national language?",
+    question: 'What is Australia\'s national language?',
     options: ['British', 'English', 'Irish'],
     correctAnswer: 1,
     category: 'australia_and_its_people',
@@ -399,11 +399,11 @@ export const australiaQuestions: Question[] = [
   {
     id: 140,
     question: 'How many distinct Aboriginal and Torres Strait Islander languages are valued in Australia?',
-    options: ['More than 100', 'About 20', 'None'],
+    options: ['More than 250', 'About 20', 'None'],
     correctAnswer: 0,
     category: 'australia_and_its_people',
     isValuesQuestion: false,
-    explanation: 'Australia values more than 100 distinct Aboriginal and Torres Strait Islander languages, reflecting the rich cultural diversity of Indigenous peoples.',
+    explanation: 'Our Common Bond states that Aboriginal and Torres Strait Islander peoples spoke more than 250 distinct languages, reflecting the rich cultural diversity of Indigenous peoples.',
     source: 'Our Common Bond - Australia and Its People',
   },
   {
@@ -428,7 +428,7 @@ export const australiaQuestions: Question[] = [
   },
   {
     id: 143,
-    question: "What is Australia's capital city?",
+    question: 'What is Australia\'s capital city?',
     options: ['Canberra', 'Sydney', 'Melbourne'],
     correctAnswer: 0,
     category: 'australia_and_its_people',
@@ -470,7 +470,7 @@ export const australiaQuestions: Question[] = [
   },
   {
     id: 147,
-    question: "What is the nation's largest city?",
+    question: 'What is the nation\'s largest city?',
     options: ['Canberra', 'Sydney', 'Perth'],
     correctAnswer: 1,
     category: 'australia_and_its_people',
@@ -482,7 +482,7 @@ export const australiaQuestions: Question[] = [
   {
     id: 148,
     question: 'Which one of the following is a national icon?',
-    options: ["Canberra's Harbour Bridge", "Sydney's Harbour Bridge", "Melbourne's Opera House"],
+    options: ['Canberra\'s Harbour Bridge', 'Sydney\'s Harbour Bridge', 'Melbourne\'s Opera House'],
     correctAnswer: 1,
     category: 'australia_and_its_people',
     isValuesQuestion: false,
@@ -770,7 +770,7 @@ export const australiaQuestions: Question[] = [
   {
     id: 176,
     question: 'What do people reflect on Australia Day?',
-    options: ["On the contribution of Australia's Head of State, King Charles III", 'On the courage and commitment of all servicemen and women', 'On our history, and the people who have contributed to our shared achievements'],
+    options: ['On the contribution of Australia\'s Head of State, King Charles III', 'On the courage and commitment of all servicemen and women', 'On our history, and the people who have contributed to our shared achievements'],
     correctAnswer: 2,
     category: 'australia_and_its_people',
     isValuesQuestion: false,
@@ -870,7 +870,7 @@ export const australiaQuestions: Question[] = [
   },
   {
     id: 186,
-    question: "Which of these statements about Australia's flags is correct?",
+    question: 'Which of these statements about Australia\'s flags is correct?',
     options: ['States and territories do not have their own flag', 'The Union Jack is one of the officially recognised flags', 'The Australian Aboriginal Flag is one of the officially recognised flags'],
     correctAnswer: 2,
     category: 'australia_and_its_people',
@@ -913,7 +913,7 @@ export const australiaQuestions: Question[] = [
   {
     id: 190,
     question: 'On the Australian National Flag, what does the Union Jack represent?',
-    options: ["Australia's Head of State, King Charles III", 'The Union of States called the Commonwealth of Australia', 'Our history of British settlement and the laws and institutions we inherited as a result'],
+    options: ['Australia\'s Head of State, King Charles III', 'The Union of States called the Commonwealth of Australia', 'Our history of British settlement and the laws and institutions we inherited as a result'],
     correctAnswer: 2,
     category: 'australia_and_its_people',
     isValuesQuestion: false,
@@ -986,7 +986,7 @@ export const australiaQuestions: Question[] = [
   {
     id: 197,
     question: 'What does the top half of the Australian Aboriginal Flag represent?',
-    options: ['The earth', 'The land', 'The Aboriginal peoples of Australia'],
+    options: ['The earth', 'The sun', 'The Aboriginal peoples of Australia'],
     correctAnswer: 2,
     category: 'australia_and_its_people',
     isValuesQuestion: false,
@@ -1066,12 +1066,12 @@ export const australiaQuestions: Question[] = [
   },
   {
     id: 205,
-    question: "In the Torres Strait Islander Flag, what does the white dancer's headdress represent?",
+    question: 'In the Torres Strait Islander Flag, what does the white dancer\'s headdress represent?',
     options: ['The island groups in the Torres Strait', 'A symbol for all Torres Strait Islanders', 'Peace'],
     correctAnswer: 1,
     category: 'australia_and_its_people',
     isValuesQuestion: false,
-    explanation: "The white dancer's headdress (dhari) on the Torres Strait Islander Flag is a symbol for all Torres Strait Islanders.",
+    explanation: 'The white dancer\'s headdress (dhari) on the Torres Strait Islander Flag is a symbol for all Torres Strait Islanders.',
     source: 'Our Common Bond - Australia and Its People',
   },
   {
@@ -1097,7 +1097,7 @@ export const australiaQuestions: Question[] = [
   {
     id: 208,
     question: 'What is the Commonwealth Coat of Arms?',
-    options: ['The official symbol of the Commonwealth of Australia', "Australia's national flower", 'The national anthem'],
+    options: ['The official symbol of the Commonwealth of Australia', 'Australia\'s national flower', 'The national anthem'],
     correctAnswer: 0,
     category: 'australia_and_its_people',
     isValuesQuestion: false,
@@ -1106,19 +1106,9 @@ export const australiaQuestions: Question[] = [
     recallCount: 2,
   },
   {
-    id: 209,
-    question: 'What does the Commonwealth Coat of Arms symbolise?',
-    options: ['His Majesty King Charles III', 'The Aboriginal People', 'The Commonwealth of Australia'],
-    correctAnswer: 2,
-    category: 'australia_and_its_people',
-    isValuesQuestion: false,
-    explanation: 'The Commonwealth Coat of Arms symbolises the Commonwealth of Australia as the nation\'s official emblem.',
-    source: 'Our Common Bond - Australia and Its People',
-  },
-  {
     id: 210,
     question: 'What does the Commonwealth Coat of Arms represent?',
-    options: ["Australia's national unity", "Australia's army", "Australia's police"],
+    options: ['Australia\'s national unity', 'Australia\'s army', 'Australia\'s police'],
     correctAnswer: 0,
     category: 'australia_and_its_people',
     isValuesQuestion: false,
@@ -1126,19 +1116,9 @@ export const australiaQuestions: Question[] = [
     source: 'Our Common Bond - Australia and Its People',
   },
   {
-    id: 211,
-    question: 'What does the Commonwealth Coat of Arms identify?',
-    options: ['The six states and federation', 'The authority and property of the Commonwealth of Australia', 'The role and authority of the Australian army'],
-    correctAnswer: 1,
-    category: 'australia_and_its_people',
-    isValuesQuestion: false,
-    explanation: 'The Commonwealth Coat of Arms identifies the authority and property of the Commonwealth of Australia.',
-    source: 'Our Common Bond - Australia and Its People',
-  },
-  {
     id: 212,
     question: 'In the Commonwealth Coat of Arms, what does the shield in the centre represent?',
-    options: ["Australia's army", 'His Majesty King Charles III', 'The six states and federation'],
+    options: ['Australia\'s army', 'His Majesty King Charles III', 'The six states and federation'],
     correctAnswer: 2,
     category: 'australia_and_its_people',
     isValuesQuestion: false,
@@ -1148,7 +1128,7 @@ export const australiaQuestions: Question[] = [
   {
     id: 213,
     question: 'Which animal is native to Australia?',
-    options: ['Kangaroo', 'Fox', 'Possum'],
+    options: ['Kangaroo', 'Fox', 'Rabbit'],
     correctAnswer: 0,
     category: 'australia_and_its_people',
     isValuesQuestion: false,
@@ -1187,7 +1167,7 @@ export const australiaQuestions: Question[] = [
   },
   {
     id: 217,
-    question: "What is Australia's national flower?",
+    question: 'What is Australia\'s national flower?',
     options: ['The sun flower', 'The golden wattle', 'The golden daffodil'],
     correctAnswer: 1,
     category: 'australia_and_its_people',
@@ -1197,7 +1177,7 @@ export const australiaQuestions: Question[] = [
   },
   {
     id: 218,
-    question: "Which of these statements about Australia's national flower, the golden wattle, is correct?",
+    question: 'Which of these statements about Australia\'s national flower, the golden wattle, is correct?',
     options: ['It grows mainly in south-western Australia', 'It has many purple flowers in spring', 'Each of the states and territories of Australia also has its own floral emblem'],
     correctAnswer: 2,
     category: 'australia_and_its_people',
@@ -1208,7 +1188,7 @@ export const australiaQuestions: Question[] = [
   },
   {
     id: 219,
-    question: "What are Australia's national colours?",
+    question: 'What are Australia\'s national colours?',
     options: ['Blue and gold', 'Green and blue', 'Green and gold'],
     correctAnswer: 2,
     category: 'australia_and_its_people',
@@ -1219,7 +1199,7 @@ export const australiaQuestions: Question[] = [
   },
   {
     id: 220,
-    question: "Where do Australia's national colours come from?",
+    question: 'Where do Australia\'s national colours come from?',
     options: ['The colours of opal', 'The colours of the golden wattle', 'The colours of the Commonwealth Coat of Arms'],
     correctAnswer: 1,
     category: 'australia_and_its_people',
@@ -1229,7 +1209,7 @@ export const australiaQuestions: Question[] = [
   },
   {
     id: 221,
-    question: "What is Australia's national gemstone?",
+    question: 'What is Australia\'s national gemstone?',
     options: ['Ruby', 'Sapphire', 'Opal'],
     correctAnswer: 2,
     category: 'australia_and_its_people',
@@ -1239,8 +1219,8 @@ export const australiaQuestions: Question[] = [
   },
   {
     id: 222,
-    question: "In Aboriginal legend, how were the colours of the opal, Australia's national gemstone, created?",
-    options: ["From a kangaroo's pouch", 'From a rainbow touching the earth', 'From a fragment of Ayers Rock'],
+    question: 'In Aboriginal legend, how were the colours of the opal, Australia\'s national gemstone, created?',
+    options: ['From a kangaroo\'s pouch', 'From a rainbow touching the earth', 'From a fragment of Ayers Rock'],
     correctAnswer: 1,
     category: 'australia_and_its_people',
     isValuesQuestion: false,
@@ -1249,7 +1229,7 @@ export const australiaQuestions: Question[] = [
   },
   {
     id: 223,
-    question: "What is the name of Australia's national anthem?",
+    question: 'What is the name of Australia\'s national anthem?',
     options: ['Advance Australia Fair', 'Advance Australia Just', 'Advance Australia Free'],
     correctAnswer: 0,
     category: 'australia_and_its_people',
@@ -1260,7 +1240,7 @@ export const australiaQuestions: Question[] = [
   },
   {
     id: 224,
-    question: "When is Australia's national anthem sung?",
+    question: 'When is Australia\'s national anthem sung?',
     options: ['Only at times of war', 'On occasions of national importance', 'Only on Australia Day'],
     correctAnswer: 1,
     category: 'australia_and_its_people',
@@ -1270,7 +1250,7 @@ export const australiaQuestions: Question[] = [
   },
   {
     id: 225,
-    question: "What is the first sentence of Australia's national anthem?",
+    question: 'What is the first sentence of Australia\'s national anthem?',
     options: ['For we are young and free', 'Beneath our radiant Southern Cross', 'Australians all let us rejoice'],
     correctAnswer: 2,
     category: 'australia_and_its_people',
@@ -1366,7 +1346,6 @@ export const australiaQuestions: Question[] = [
     source: 'Our Common Bond - Australia and Its People',
     recallCount: 1,
   },
-
 ];
 
 export default australiaQuestions;

@@ -10,6 +10,7 @@ import {
   Linking,
 } from 'react-native';
 import { useRouter } from 'expo-router';
+import { useFocusEffect } from '@react-navigation/native';
 import { Ionicons } from '@expo/vector-icons';
 import { LinearGradient } from 'expo-linear-gradient';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
@@ -165,10 +166,6 @@ export default function HomeScreen() {
     valuesMastered: 0,
   });
 
-  useEffect(() => {
-    loadProgress();
-  }, []);
-
   const loadProgress = useCallback(async () => {
     const p = await getProgress();
     setProgress({
@@ -180,6 +177,18 @@ export default function HomeScreen() {
     });
   }, []);
 
+  useEffect(() => {
+    loadProgress();
+  }, [loadProgress]);
+
+  // Tabs stay mounted, so reload on focus too — otherwise the dashboard
+  // shows pre-quiz stats until the app is restarted.
+  useFocusEffect(
+    useCallback(() => {
+      loadProgress();
+    }, [loadProgress])
+  );
+
   const categoryCounts = useMemo(() => getQuestionCountByCategory(), []);
 
   return (
@@ -188,7 +197,7 @@ export default function HomeScreen() {
       <View style={[styles.heroWrap, { paddingTop: insets.top }]}>
         {/* Dark blue background behind everything */}
         <LinearGradient
-          colors={['#000C2D', '#001245', '#00008B']}
+          colors={[Colors.darkBlue, Colors.blue, Colors.darkBlue]}
           style={StyleSheet.absoluteFill}
         />
 
@@ -197,7 +206,7 @@ export default function HomeScreen() {
           <AustralianFlag />
           {/* Soft fade at bottom of flag */}
           <LinearGradient
-            colors={['transparent', 'rgba(0,12,45,0.7)', '#000C2D']}
+            colors={['transparent', 'rgba(0,26,78,0.7)', Colors.darkBlue]}
             style={styles.flagFade}
           />
         </View>
@@ -238,7 +247,7 @@ export default function HomeScreen() {
             activeOpacity={0.85}
           >
             <LinearGradient
-              colors={['#0052CC', '#003BA3']}
+              colors={[Colors.blue, Colors.darkBlue]}
               start={{ x: 0, y: 0 }}
               end={{ x: 1, y: 1 }}
               style={styles.resumeCardGradient}
@@ -279,7 +288,7 @@ export default function HomeScreen() {
             activeOpacity={0.85}
           >
             <LinearGradient
-              colors={['#0052CC', '#003BA3']}
+              colors={[Colors.blue, Colors.darkBlue]}
               start={{ x: 0, y: 0 }}
               end={{ x: 1, y: 1 }}
               style={styles.resumeCardGradient}
@@ -314,14 +323,14 @@ export default function HomeScreen() {
           <View style={styles.simulationCardContent}>
             <View style={styles.simulationCardLeft}>
               <View style={styles.simulationCardIcon}>
-                <Ionicons name="document-text" size={40} color="#DC3545" />
+                <Ionicons name="document-text" size={40} color={Colors.error} />
               </View>
               <View style={styles.simulationCardText}>
                 <Text style={styles.simulationCardTitle}>Official Simulation</Text>
                 <Text style={styles.simulationCardSubtitle}>20 random questions under real exam conditions (45-minute timer)</Text>
               </View>
             </View>
-            <Ionicons name="arrow-forward" size={24} color="#DC3545" />
+            <Ionicons name="arrow-forward" size={24} color={Colors.error} />
           </View>
         </TouchableOpacity>
       </View>
@@ -337,7 +346,7 @@ export default function HomeScreen() {
         >
           <View style={styles.studyCardContent}>
             <View style={styles.studyCardIconBg}>
-              <Ionicons name="library" size={32} color="#00843D" />
+              <Ionicons name="library" size={32} color={Colors.green} />
             </View>
             <View style={styles.studyCardText}>
               <Text style={styles.studyCardTitle}>Study by Topic</Text>
@@ -354,35 +363,35 @@ export default function HomeScreen() {
         <View style={styles.infoCard}>
           <View style={styles.infoHeader}>
             <View style={[styles.infoIconCircle, { backgroundColor: Colors.lightGold }]}>
-              <Ionicons name="stats-chart" size={20} color="#B8860B" />
+              <Ionicons name="stats-chart" size={20} color={Colors.goldDark} />
             </View>
             <Text style={styles.infoTitle}>Your Progress</Text>
           </View>
 
           <View style={styles.infoGrid}>
             <View style={styles.infoGridItem}>
-              <LinearGradient colors={['#002B7F', '#0048CC']} style={styles.infoGridBadge}>
+              <LinearGradient colors={[Colors.blue, Colors.gradientBlue]} style={styles.infoGridBadge}>
                 <Text style={styles.infoGridNumber}>{progress.totalQuizzesTaken} / 25</Text>
               </LinearGradient>
               <Text style={styles.infoGridSubtext}>Completed</Text>
               <Text style={styles.infoGridLabel}>Mock Tests{'\n'}Done</Text>
             </View>
             <View style={styles.infoGridItem}>
-              <LinearGradient colors={['#00843D', '#00A84D']} style={styles.infoGridBadge}>
+              <LinearGradient colors={[Colors.green, Colors.gradientGreen]} style={styles.infoGridBadge}>
                 <Text style={styles.infoGridNumber}>{Math.round(progress.averageScore)}%</Text>
               </LinearGradient>
               <Text style={styles.infoGridSubtext}>Ready</Text>
               <Text style={styles.infoGridLabel}>Average{'\n'}Score</Text>
             </View>
             <View style={styles.infoGridItem}>
-              <LinearGradient colors={['#DC3545', '#E85565']} style={styles.infoGridBadge}>
+              <LinearGradient colors={[Colors.error, Colors.gradientRed]} style={styles.infoGridBadge}>
                 <Text style={styles.infoGridNumber}>{progress.valuesMastered || 0} / 5</Text>
               </LinearGradient>
               <Text style={styles.infoGridSubtext}>{(progress.valuesMastered || 0) === 5 ? 'Mastered' : 'In Progress'}</Text>
               <Text style={styles.infoGridLabel}>Values{'\n'}Mastered</Text>
             </View>
             <View style={styles.infoGridItem}>
-              <LinearGradient colors={['#495057', '#6C757D']} style={styles.infoGridBadge}>
+              <LinearGradient colors={[Colors.darkGray, Colors.gradientGray]} style={styles.infoGridBadge}>
                 <Text style={styles.infoGridNumber}>{progress.currentStreak}</Text>
               </LinearGradient>
               <Text style={styles.infoGridSubtext}>Days Streak</Text>
@@ -413,7 +422,7 @@ export default function HomeScreen() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#F0F2F5',
+    backgroundColor: Colors.offWhite,
   },
 
   // ===== HERO =====
@@ -438,9 +447,9 @@ const styles = StyleSheet.create({
     marginTop: -20,
   },
   heroTitle: {
-    fontSize: 30,
+    fontSize: Fonts.sizes.xxl,
     fontWeight: '900',
-    color: '#FFFFFF',
+    color: Colors.white,
     textAlign: 'center',
     letterSpacing: 0.5,
     textShadowColor: 'rgba(0,0,0,0.6)',
@@ -448,9 +457,9 @@ const styles = StyleSheet.create({
     textShadowRadius: 8,
   },
   heroTitleGold: {
-    fontSize: 30,
+    fontSize: Fonts.sizes.xxl,
     fontWeight: '900',
-    color: '#FFD700',
+    color: Colors.gold,
     textAlign: 'center',
     letterSpacing: 0.5,
     marginBottom: 10,
@@ -470,12 +479,12 @@ const styles = StyleSheet.create({
     backgroundColor: 'rgba(255,215,0,0.5)',
   },
   goldStar: {
-    fontSize: 14,
-    color: '#FFD700',
+    fontSize: Fonts.sizes.sm,
+    color: Colors.gold,
     marginHorizontal: 8,
   },
   heroSubtitle: {
-    fontSize: 13,
+    fontSize: Fonts.sizes.sm,
     color: 'rgba(255,255,255,0.75)',
     textAlign: 'center',
     lineHeight: 19,
@@ -517,13 +526,13 @@ const styles = StyleSheet.create({
     marginBottom: 16,
   },
   resumeCardGreeting: {
-    fontSize: 24,
+    fontSize: Fonts.sizes.xl,
     fontWeight: '800',
     color: Colors.white,
     marginBottom: 4,
   },
   resumeCardTagline: {
-    fontSize: 14,
+    fontSize: Fonts.sizes.sm,
     color: 'rgba(255,255,255,0.85)',
     fontWeight: '500',
   },
@@ -541,16 +550,16 @@ const styles = StyleSheet.create({
   },
   progressBarFill: {
     height: '100%',
-    backgroundColor: '#4CAF50',
+    backgroundColor: Colors.success,
     borderRadius: 4,
   },
   progressText: {
-    fontSize: 12,
+    fontSize: Fonts.sizes.xs,
     color: 'rgba(255,255,255,0.8)',
     fontWeight: '500',
   },
   resumeCardNewUserText: {
-    fontSize: 13,
+    fontSize: Fonts.sizes.sm,
     color: 'rgba(255,255,255,0.9)',
     lineHeight: 20,
     fontWeight: '500',
@@ -598,7 +607,7 @@ const styles = StyleSheet.create({
     width: 56,
     height: 56,
     borderRadius: 12,
-    backgroundColor: '#FFF0F0',
+    backgroundColor: Colors.errorLight,
     alignItems: 'center',
     justifyContent: 'center',
     marginRight: 12,
@@ -607,13 +616,13 @@ const styles = StyleSheet.create({
     flex: 1,
   },
   simulationCardTitle: {
-    fontSize: 15,
+    fontSize: Fonts.sizes.md,
     fontWeight: '700',
     color: Colors.charcoal,
     marginBottom: 3,
   },
   simulationCardSubtitle: {
-    fontSize: 12,
+    fontSize: Fonts.sizes.xs,
     color: Colors.gray,
     lineHeight: 16,
   },
@@ -645,7 +654,7 @@ const styles = StyleSheet.create({
     width: 50,
     height: 50,
     borderRadius: 12,
-    backgroundColor: '#E8F5E9',
+    backgroundColor: Colors.lightGreen,
     alignItems: 'center',
     justifyContent: 'center',
     marginRight: 12,
@@ -654,7 +663,7 @@ const styles = StyleSheet.create({
     flex: 1,
   },
   studyCardTitle: {
-    fontSize: 15,
+    fontSize: Fonts.sizes.md,
     fontWeight: '700',
     color: Colors.charcoal,
     marginBottom: 2,
@@ -687,7 +696,7 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
   },
   infoTitle: {
-    fontSize: 17,
+    fontSize: Fonts.sizes.lg,
     fontWeight: '700',
     color: Colors.charcoal,
   },
@@ -713,13 +722,13 @@ const styles = StyleSheet.create({
     fontSize: 16,
   },
   infoGridLabel: {
-    fontSize: 11,
+    fontSize: Fonts.sizes.xs,
     color: Colors.darkGray,
     textAlign: 'center',
     lineHeight: 14,
   },
   infoGridSubtext: {
-    fontSize: 10,
+    fontSize: Fonts.sizes.xs,
     color: Colors.gray,
     marginTop: 2,
     marginBottom: 2,
@@ -730,23 +739,23 @@ const styles = StyleSheet.create({
     marginHorizontal: Spacing.lg,
     marginBottom: Spacing.lg,
     padding: 16,
-    backgroundColor: '#A61C2E',
+    backgroundColor: Colors.errorDark,
     borderRadius: 12,
     borderLeftWidth: 4,
-    borderLeftColor: '#7D1620',
+    borderLeftColor: Colors.errorDarker,
   },
   alertContent: {
     flexDirection: 'row',
     alignItems: 'flex-start',
   },
   alertTitle: {
-    fontSize: 14,
+    fontSize: Fonts.sizes.sm,
     fontWeight: '700',
     color: Colors.white,
     marginBottom: 4,
   },
   alertDescription: {
-    fontSize: 13,
+    fontSize: Fonts.sizes.sm,
     color: Colors.white,
     lineHeight: 18,
   },
@@ -760,7 +769,7 @@ const styles = StyleSheet.create({
     gap: 10,
   },
   sectionTitle: {
-    fontSize: 17,
+    fontSize: Fonts.sizes.lg,
     fontWeight: '700',
     color: Colors.charcoal,
   },

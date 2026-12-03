@@ -317,7 +317,7 @@ const styles = StyleSheet.create({
   answerFullText: {
     fontSize: Fonts.sizes.sm,
     color: Colors.error,
-    backgroundColor: '#FFE5E5',
+    backgroundColor: Colors.errorTint,
     borderRadius: BorderRadius.md,
     padding: Spacing.md,
     marginBottom: Spacing.md,
@@ -337,7 +337,7 @@ const styles = StyleSheet.create({
   correctFullText: {
     fontSize: Fonts.sizes.sm,
     color: Colors.green,
-    backgroundColor: '#E5F5E5',
+    backgroundColor: Colors.lightGreen,
     borderRadius: BorderRadius.md,
     padding: Spacing.md,
     marginBottom: Spacing.md,
@@ -348,7 +348,7 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'flex-start',
     gap: Spacing.sm,
-    backgroundColor: '#E5F2FF',
+    backgroundColor: Colors.infoLight,
     borderRadius: BorderRadius.md,
     padding: Spacing.md,
     marginTop: Spacing.sm,
@@ -420,7 +420,7 @@ const styles = StyleSheet.create({
     marginTop: Spacing.xl,
   },
   tipBox: {
-    backgroundColor: '#E5F2FF',
+    backgroundColor: Colors.infoLight,
     borderRadius: BorderRadius.lg,
     padding: Spacing.lg,
     flexDirection: 'row',

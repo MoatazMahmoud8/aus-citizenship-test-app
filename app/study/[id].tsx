@@ -8,17 +8,22 @@ import {
 } from 'react-native';
 import { useLocalSearchParams, useRouter } from 'expo-router';
 import { Ionicons } from '@expo/vector-icons';
-import { Colors, Fonts, Spacing, BorderRadius, Shadows } from '../../constants/theme';
+import { Colors, Fonts, Spacing, BorderRadius, Shadows, scaledSize, FontSizePreference } from '../../constants/theme';
 import { studySections } from '../../data/studyMaterials';
 import { StudySection } from '../../constants/types';
-import { markStudySectionComplete } from '../../utils/storage';
+import { markStudySectionComplete, getSettings } from '../../utils/storage';
 
 export default function StudyDetailScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
   const router = useRouter();
   const [expandedSection, setExpandedSection] = useState<number | null>(0);
+  const [fontSizePref, setFontSizePref] = useState<FontSizePreference>('medium');
 
   const section = studySections.find((s) => s.id === id);
+
+  useEffect(() => {
+    getSettings().then((settings) => setFontSizePref(settings.fontSize));
+  }, []);
 
   useEffect(() => {
     if (section) {
@@ -66,7 +71,17 @@ export default function StudyDetailScreen() {
             <View style={styles.keyFactNumber}>
               <Text style={styles.keyFactNumberText}>{index + 1}</Text>
             </View>
-            <Text style={styles.keyFactText}>{fact}</Text>
+            <Text
+              style={[
+                styles.keyFactText,
+                {
+                  fontSize: scaledSize(Fonts.sizes.sm, fontSizePref),
+                  lineHeight: scaledSize(20, fontSizePref),
+                },
+              ]}
+            >
+              {fact}
+            </Text>
           </View>
         ))}
       </View>
@@ -90,14 +105,41 @@ export default function StudyDetailScreen() {
 
           {expandedSection === index && (
             <View style={styles.contentBody}>
-              <Text style={styles.bodyText}>{content.body}</Text>
+              <Text
+                style={[
+                  styles.bodyText,
+                  {
+                    fontSize: scaledSize(Fonts.sizes.md, fontSizePref),
+                    lineHeight: scaledSize(24, fontSizePref),
+                  },
+                ]}
+              >
+                {content.body}
+              </Text>
 
               {content.bulletPoints && content.bulletPoints.length > 0 && (
                 <View style={styles.bulletList}>
                   {content.bulletPoints.map((point, i) => (
                     <View key={i} style={styles.bulletRow}>
-                      <Text style={styles.bullet}>•</Text>
-                      <Text style={styles.bulletText}>{point}</Text>
+                      <Text
+                        style={[
+                          styles.bullet,
+                          { fontSize: scaledSize(Fonts.sizes.md, fontSizePref) },
+                        ]}
+                      >
+                        •
+                      </Text>
+                      <Text
+                        style={[
+                          styles.bulletText,
+                          {
+                            fontSize: scaledSize(Fonts.sizes.md, fontSizePref),
+                            lineHeight: scaledSize(22, fontSizePref),
+                          },
+                        ]}
+                      >
+                        {point}
+                      </Text>
                     </View>
                   ))}
                 </View>
@@ -110,7 +152,15 @@ export default function StudyDetailScreen() {
                     size={20}
                     color={Colors.error}
                   />
-                  <Text style={styles.importantNoteText}>
+                  <Text
+                    style={[
+                      styles.importantNoteText,
+                      {
+                        fontSize: scaledSize(Fonts.sizes.sm, fontSizePref),
+                        lineHeight: scaledSize(20, fontSizePref),
+                      },
+                    ]}
+                  >
                     {content.importantNote}
                   </Text>
                 </View>
@@ -185,7 +235,7 @@ const styles = StyleSheet.create({
     backgroundColor: Colors.white,
     borderRadius: BorderRadius.lg,
     borderWidth: 1,
-    borderColor: '#DDE7FF',
+    borderColor: Colors.infoBorder,
     ...Shadows.small,
   },
   keyFactsHeader: {
@@ -301,7 +351,7 @@ const styles = StyleSheet.create({
   },
   importantNote: {
     flexDirection: 'row',
-    backgroundColor: '#FFF3F3',
+    backgroundColor: Colors.errorLight,
     padding: Spacing.md,
     borderRadius: BorderRadius.sm,
     gap: Spacing.sm,

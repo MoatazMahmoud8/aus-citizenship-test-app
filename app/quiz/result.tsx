@@ -46,6 +46,10 @@ export default function ResultScreen() {
   const scorePercent = parseInt(params.scorePercent || '0', 10);
 
   const valuesAllCorrect = valuesCorrect === valuesTotalQuestions;
+  // Pass mark scaled to this quiz's length (quick/category quizzes are not 20 questions)
+  const passMarkQuestions = Math.ceil(
+    (QUIZ_CONFIG.PASS_MARK_PERCENT / 100) * totalQuestions
+  );
   const emoji = getGradeEmoji(scorePercent);
   const gradeText = getGradeText(scorePercent);
   const message = getMotivationalMessage(scorePercent);
@@ -131,8 +135,7 @@ export default function ResultScreen() {
         <View style={styles.detailRow}>
           <Text style={styles.detailLabel}>Pass Mark Required</Text>
           <Text style={styles.detailValue}>
-            {QUIZ_CONFIG.PASS_MARK_PERCENT}% ({QUIZ_CONFIG.PASS_MARK_QUESTIONS}/
-            {QUIZ_CONFIG.TOTAL_QUESTIONS})
+            {QUIZ_CONFIG.PASS_MARK_PERCENT}% ({passMarkQuestions}/{totalQuestions})
           </Text>
         </View>
 
@@ -347,7 +350,7 @@ const styles = StyleSheet.create({
   },
   warningBox: {
     flexDirection: 'row',
-    backgroundColor: '#FFF3F3',
+    backgroundColor: Colors.errorLight,
     padding: Spacing.md,
     borderRadius: BorderRadius.sm,
     marginTop: Spacing.sm,

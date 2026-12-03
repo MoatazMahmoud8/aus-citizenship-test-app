@@ -110,8 +110,13 @@ export async function updateProgressAfterQuiz(result: QuizResult, questions?: an
     for (const answer of result.answers) {
       // Check if this is a values question that was answered correctly
       if (answer.isCorrect) {
-        // Add to set of correctly answered values questions (avoid duplicates)
-        if (!progress.valuesQuestionsAnsweredCorrectly.includes(answer.questionId)) {
+        // Only values questions count towards values mastery — look the
+        // question up instead of counting every correct answer.
+        const answeredQuestion = questions?.find((q) => q.id === answer.questionId);
+        if (
+          answeredQuestion?.isValuesQuestion &&
+          !progress.valuesQuestionsAnsweredCorrectly.includes(answer.questionId)
+        ) {
           progress.valuesQuestionsAnsweredCorrectly.push(answer.questionId);
         }
         

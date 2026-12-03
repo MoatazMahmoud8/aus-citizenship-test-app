@@ -4,11 +4,7 @@ export const democraticQuestions: Question[] = [
   {
     id: 301,
     question: 'What do people pledge at the citizenship ceremony?',
-    options: [
-      'Allegiance to His Majesty King Charles III',
-      'To share Australia\'s democratic beliefs and to respect its rights and liberties',
-      'To be citizens of Australia',
-    ],
+    options: ['Allegiance to His Majesty King Charles III', 'To share Australia\'s democratic beliefs and to respect its rights and liberties', 'To be citizens of Australia'],
     correctAnswer: 1,
     category: 'democratic_beliefs',
     isValuesQuestion: false,
@@ -16,28 +12,9 @@ export const democraticQuestions: Question[] = [
     source: 'Our Common Bond - Democratic Beliefs',
   },
   {
-    id: 302,
-    question: 'What is Australia\'s system of government?',
-    options: [
-      'Parliamentary Monarchy',
-      'Republic',
-      'Parliamentary democracy',
-    ],
-    correctAnswer: 2,
-    category: 'democratic_beliefs',
-    isValuesQuestion: false,
-    explanation: 'Australia\'s system of government is a parliamentary democracy, where citizens vote for representatives to make decisions on their behalf.',
-    source: 'Our Common Bond - Democratic Beliefs',
-    recallCount: 2,
-  },
-  {
     id: 303,
     question: 'What is a parliamentary democracy?',
-    options: [
-      'A system of government in which citizens vote for people to represent them in parliament',
-      'A system of government in which citizens directly make laws',
-      'A system of government in which the representatives in parliament do not answer to the people',
-    ],
+    options: ['A system of government in which citizens vote for people to represent them in parliament', 'A system of government in which citizens directly make laws', 'A system of government in which the representatives in parliament do not answer to the people'],
     correctAnswer: 0,
     category: 'democratic_beliefs',
     isValuesQuestion: false,
@@ -46,28 +23,9 @@ export const democraticQuestions: Question[] = [
     recallCount: 2,
   },
   {
-    id: 304,
-    question: 'In Australia, where does the power of the government come from?',
-    options: [
-      'The King of Australia',
-      'The Australian people',
-      'From the major Australian corporations',
-    ],
-    correctAnswer: 1,
-    category: 'democratic_beliefs',
-    isValuesQuestion: false,
-    explanation: 'In Australia, the power of the government comes from the Australian people, who elect their representatives.',
-    source: 'Our Common Bond - Democratic Beliefs',
-    recallCount: 2,
-  },
-  {
     id: 305,
     question: 'Who must the representatives in parliament answer to?',
-    options: [
-      'The Governor-General',
-      'The Senate',
-      'The people',
-    ],
+    options: ['The Governor-General', 'The Senate', 'The people'],
     correctAnswer: 2,
     category: 'democratic_beliefs',
     isValuesQuestion: false,
@@ -77,11 +35,7 @@ export const democraticQuestions: Question[] = [
   {
     id: 306,
     question: 'In Australia, who is equal under the law?',
-    options: [
-      'All Australians',
-      'The government',
-      'The police',
-    ],
+    options: ['All Australians', 'The government', 'The police'],
     correctAnswer: 0,
     category: 'democratic_beliefs',
     isValuesQuestion: false,
@@ -89,27 +43,9 @@ export const democraticQuestions: Question[] = [
     source: 'Our Common Bond - Democratic Beliefs',
   },
   {
-    id: 307,
-    question: 'Who is above the law in Australia?',
-    options: [
-      'Parliament members',
-      'The police',
-      'Nobody',
-    ],
-    correctAnswer: 2,
-    category: 'democratic_beliefs',
-    isValuesQuestion: false,
-    explanation: 'Nobody is above the law in Australia. The rule of law applies equally to every person.',
-    source: 'Our Common Bond - Democratic Beliefs',
-  },
-  {
     id: 308,
     question: 'What does the Rule of Law mean?',
-    options: [
-      'People who hold positions of power in the Australian community are above the law',
-      'No person, group or religious rule is above the law',
-      'The Australian government can rule by force using the laws of Australia',
-    ],
+    options: ['People who hold positions of power in the Australian community are above the law', 'No person, group or religious rule is above the law', 'The Australian government can rule by force using the laws of Australia'],
     correctAnswer: 1,
     category: 'democratic_beliefs',
     isValuesQuestion: false,
@@ -120,11 +56,7 @@ export const democraticQuestions: Question[] = [
   {
     id: 309,
     question: 'Which of the following is an example of an Australian belief?',
-    options: [
-      'Change should occur through violent demonstrations and protests',
-      'We embrace violence as a way to change a person\'s mind or the law',
-      'We are proud to live in a peaceful country with a stable system of government',
-    ],
+    options: ['Change should occur through violent demonstrations and protests', 'We embrace violence as a way to change a person\'s mind or the law', 'We are proud to live in a peaceful country with a stable system of government'],
     correctAnswer: 2,
     category: 'democratic_beliefs',
     isValuesQuestion: false,
@@ -134,11 +66,7 @@ export const democraticQuestions: Question[] = [
   {
     id: 310,
     question: 'Which of these statements about Australia is correct?',
-    options: [
-      'Australia is a peaceful country',
-      'Not all Australians are equal under the law',
-      'Australia has an unstable system of government',
-    ],
+    options: ['Australia is a peaceful country', 'Not all Australians are equal under the law', 'Australia has an unstable system of government'],
     correctAnswer: 0,
     category: 'democratic_beliefs',
     isValuesQuestion: false,
@@ -148,11 +76,7 @@ export const democraticQuestions: Question[] = [
   {
     id: 311,
     question: 'In Australia, how should change occur?',
-    options: [
-      'Quickly and through forceful persuasion',
-      'Through violence as a way to change a person\'s mind or the law',
-      'Through discussion, peaceful persuasion, and the democratic process',
-    ],
+    options: ['Quickly and through forceful persuasion', 'Through violence as a way to change a person\'s mind or the law', 'Through discussion, peaceful persuasion, and the democratic process'],
     correctAnswer: 2,
     category: 'democratic_beliefs',
     isValuesQuestion: false,
@@ -162,11 +86,7 @@ export const democraticQuestions: Question[] = [
   {
     id: 312,
     question: 'Australia\'s democratic system is based on which principle?',
-    options: [
-      'People who hold positions of power in the Australian community have more rights',
-      'The police is above the law',
-      'Every individual, regardless of their background, has rights and equality under Australian law',
-    ],
+    options: ['People who hold positions of power in the Australian community have more rights', 'The police is above the law', 'Every individual, regardless of their background, has rights and equality under Australian law'],
     correctAnswer: 2,
     category: 'democratic_beliefs',
     isValuesQuestion: false,
@@ -176,11 +96,7 @@ export const democraticQuestions: Question[] = [
   {
     id: 313,
     question: 'What is an important part of being Australian?',
-    options: [
-      'Making lots of money',
-      'Surfing and camping',
-      'Treat each other with dignity and respect, regardless of differences',
-    ],
+    options: ['Making lots of money', 'Surfing and camping', 'Treat each other with dignity and respect, regardless of differences'],
     correctAnswer: 2,
     category: 'democratic_beliefs',
     isValuesQuestion: false,
@@ -190,11 +106,7 @@ export const democraticQuestions: Question[] = [
   {
     id: 314,
     question: 'Which of these are Australian freedoms?',
-    options: [
-      'Freedoms of speech, expression, association, and freedom for some religions only',
-      'Freedoms of speech, expression, religion, and freedom of association under certain rules',
-      'Freedoms of speech, expression, association, and religion',
-    ],
+    options: ['Freedoms of speech, expression, association, and freedom for some religions only', 'Freedoms of speech, expression, religion, and freedom of association under certain rules', 'Freedoms of speech, expression, association, and religion'],
     correctAnswer: 2,
     category: 'democratic_beliefs',
     isValuesQuestion: false,
@@ -204,11 +116,7 @@ export const democraticQuestions: Question[] = [
   {
     id: 315,
     question: 'What does freedom of speech mean?',
-    options: [
-      'People can sometimes disobey Australian laws',
-      'People can say and write what they think, and discuss their ideas with others',
-      'People can say and write what they think, as long as they do not criticise the government',
-    ],
+    options: ['People can sometimes disobey Australian laws', 'People can say and write what they think, and discuss their ideas with others', 'People can say and write what they think, as long as they do not criticise the government'],
     correctAnswer: 1,
     category: 'democratic_beliefs',
     isValuesQuestion: false,
@@ -218,11 +126,7 @@ export const democraticQuestions: Question[] = [
   {
     id: 316,
     question: 'Which of these statements about freedom of speech is correct?',
-    options: [
-      'People can protest peacefully against government decisions and campaign to change laws',
-      'People cannot criticise the government',
-      'Freedom of speech is not a core Australian value',
-    ],
+    options: ['People can protest peacefully against government decisions and campaign to change laws', 'People cannot criticise the government', 'Freedom of speech is not a core Australian value'],
     correctAnswer: 0,
     category: 'democratic_beliefs',
     isValuesQuestion: false,
@@ -232,11 +136,7 @@ export const democraticQuestions: Question[] = [
   {
     id: 317,
     question: 'Which of these is an example of freedom of speech?',
-    options: [
-      'Men and women are treated equally in a court of law',
-      'Australians are free to not follow a religion',
-      'People can peacefully protest against a government action',
-    ],
+    options: ['Men and women are treated equally in a court of law', 'Australians are free to not follow a religion', 'People can peacefully protest against a government action'],
     correctAnswer: 2,
     category: 'democratic_beliefs',
     isValuesQuestion: false,
@@ -246,11 +146,7 @@ export const democraticQuestions: Question[] = [
   {
     id: 318,
     question: 'What does freedom of expression mean?',
-    options: [
-      'People are free to have social or political discussion, but only in private places',
-      'People can express their views, including through art, film, music and literature',
-      'The laws of Australia do not have to be obeyed while engaging in freedom of expression',
-    ],
+    options: ['People are free to have social or political discussion, but only in private places', 'People can express their views, including through art, film, music and literature', 'The laws of Australia do not have to be obeyed while engaging in freedom of expression'],
     correctAnswer: 1,
     category: 'democratic_beliefs',
     isValuesQuestion: false,
@@ -260,11 +156,7 @@ export const democraticQuestions: Question[] = [
   {
     id: 319,
     question: 'Which of these statements about freedom of expression is correct?',
-    options: [
-      'You can only express your views through art and film',
-      'We do not have to respect other people\'s freedom of expression',
-      'People are free to meet in public or private places for social or political discussion',
-    ],
+    options: ['You can only express your views through art and film', 'We do not have to respect other people\'s freedom of expression', 'People are free to meet in public or private places for social or political discussion'],
     correctAnswer: 2,
     category: 'democratic_beliefs',
     isValuesQuestion: false,
@@ -274,11 +166,7 @@ export const democraticQuestions: Question[] = [
   {
     id: 320,
     question: 'What is freedom of association?',
-    options: [
-      'The right to form and join associations to pursue common goals',
-      'People can express their views, including through art, film, music and literature',
-      'People can say and write what they think, and discuss their ideas with others',
-    ],
+    options: ['The right to form and join associations to pursue common goals', 'People can express their views, including through art, film, music and literature', 'People can say and write what they think, and discuss their ideas with others'],
     correctAnswer: 0,
     category: 'democratic_beliefs',
     isValuesQuestion: false,
@@ -287,12 +175,8 @@ export const democraticQuestions: Question[] = [
   },
   {
     id: 321,
-    question: 'In Australia, you must join?',
-    options: [
-      'A political party',
-      'A religious group',
-      'You decide what to join or not to join',
-    ],
+    question: 'In Australia, are people required to join a political party or a religious group?',
+    options: ['Yes — everyone must join a political party', 'Yes — everyone must join a religious group', 'No — you decide what to join or not to join'],
     correctAnswer: 2,
     category: 'democratic_beliefs',
     isValuesQuestion: false,
@@ -302,11 +186,7 @@ export const democraticQuestions: Question[] = [
   {
     id: 322,
     question: 'Which of the following statements about freedom of association is correct?',
-    options: [
-      'People can only join the political party currently in power',
-      'Australians can gather with others to protest against a government action or an organisation',
-      'People can be forced into joining a particular legal organisation, based on their religion or cultural heritage',
-    ],
+    options: ['People can only join the political party currently in power', 'Australians can gather with others to protest against a government action or an organisation', 'People can be forced into joining a particular legal organisation, based on their religion or cultural heritage'],
     correctAnswer: 1,
     category: 'democratic_beliefs',
     isValuesQuestion: false,
@@ -316,11 +196,7 @@ export const democraticQuestions: Question[] = [
   {
     id: 323,
     question: 'In Australia, how can people protest against a government action or an organisation?',
-    options: [
-      'People can protest peacefully and they must not injure any person or damage property',
-      'People cannot protest against the government',
-      'People are allowed to protest violently',
-    ],
+    options: ['People can protest peacefully and they must not injure any person or damage property', 'People cannot protest against the government', 'People are allowed to protest violently'],
     correctAnswer: 0,
     category: 'democratic_beliefs',
     isValuesQuestion: false,
@@ -330,11 +206,7 @@ export const democraticQuestions: Question[] = [
   {
     id: 324,
     question: 'What type of religious heritage does Australia have?',
-    options: [
-      'Protestant',
-      'Judaeo-Christian',
-      'Atheist',
-    ],
+    options: ['Protestant', 'Judaeo-Christian', 'Atheist'],
     correctAnswer: 1,
     category: 'democratic_beliefs',
     isValuesQuestion: false,
@@ -344,11 +216,7 @@ export const democraticQuestions: Question[] = [
   {
     id: 325,
     question: 'What is the religious affiliation of the Australian government?',
-    options: [
-      'Christian',
-      'Secular',
-      'Protestant',
-    ],
+    options: ['Christian', 'Secular', 'Protestant'],
     correctAnswer: 1,
     category: 'democratic_beliefs',
     isValuesQuestion: false,
@@ -356,28 +224,9 @@ export const democraticQuestions: Question[] = [
     source: 'Our Common Bond - Democratic Beliefs',
   },
   {
-    id: 326,
-    question: 'Which of these statements about freedom of religion is correct?',
-    options: [
-      'Australians must follow a religion, as long as its practices obey Australian laws',
-      'Australia has an official national religion',
-      'The government and the law treat all citizens equally, whatever their religion or beliefs',
-    ],
-    correctAnswer: 2,
-    category: 'democratic_beliefs',
-    isValuesQuestion: false,
-    explanation: 'The government and the law treat all citizens equally, regardless of their religion or beliefs.',
-    source: 'Our Common Bond - Democratic Beliefs',
-    recallCount: 1,
-  },
-  {
     id: 327,
     question: 'What does it mean to be a secular government?',
-    options: [
-      'It operates within the authority of the national religious entities',
-      'It operates separately from churches or other religious entities',
-      'The heads of state must belong to a certain religion',
-    ],
+    options: ['It operates within the authority of the national religious entities', 'It operates separately from churches or other religious entities', 'The heads of state must belong to a certain religion'],
     correctAnswer: 1,
     category: 'democratic_beliefs',
     isValuesQuestion: false,
@@ -385,27 +234,9 @@ export const democraticQuestions: Question[] = [
     source: 'Our Common Bond - Democratic Beliefs',
   },
   {
-    id: 328,
-    question: 'What is Australia\'s official national religion?',
-    options: [
-      'Christianity',
-      'Judaism',
-      'Australia has no official national religion',
-    ],
-    correctAnswer: 2,
-    category: 'democratic_beliefs',
-    isValuesQuestion: false,
-    explanation: 'Australia has no official national religion. The government is secular and treats all religions equally.',
-    source: 'Our Common Bond - Democratic Beliefs',
-  },
-  {
     id: 329,
     question: 'In Australia, what religion must people follow?',
-    options: [
-      'Folk religion',
-      'People are free to follow any religion they choose. They may also not choose to follow a religion',
-      'Spiritism',
-    ],
+    options: ['Folk religion', 'People are free to follow any religion they choose. They may also not choose to follow a religion', 'Spiritism'],
     correctAnswer: 1,
     category: 'democratic_beliefs',
     isValuesQuestion: false,
@@ -415,11 +246,7 @@ export const democraticQuestions: Question[] = [
   {
     id: 330,
     question: 'What law prevails where there is a conflict between an Australian law and a religious practice?',
-    options: [
-      'Australian law',
-      'Religious law',
-      'Judaeo-Christian law',
-    ],
+    options: ['Australian law', 'Religious law', 'Judaeo-Christian law'],
     correctAnswer: 0,
     category: 'democratic_beliefs',
     isValuesQuestion: false,
@@ -429,11 +256,7 @@ export const democraticQuestions: Question[] = [
   {
     id: 331,
     question: 'Which of these statements about gender equality is correct?',
-    options: [
-      'It is lawful to discriminate against a person because of their gender',
-      'Men and women have equal rights in Australia',
-      'Only men have a \'fair go\'',
-    ],
+    options: ['It is lawful to discriminate against a person because of their gender', 'Men and women have equal rights in Australia', 'Only men have a \'fair go\''],
     correctAnswer: 1,
     category: 'democratic_beliefs',
     isValuesQuestion: false,
@@ -443,11 +266,7 @@ export const democraticQuestions: Question[] = [
   {
     id: 332,
     question: 'Which of these is an example of equality in Australia?',
-    options: [
-      'Men and women have equal rights',
-      'Everyone follows the same religion',
-      'Everyone belongs to the same political party',
-    ],
+    options: ['Men and women have equal rights', 'Everyone follows the same religion', 'Everyone belongs to the same political party'],
     correctAnswer: 0,
     category: 'democratic_beliefs',
     isValuesQuestion: false,
@@ -457,11 +276,7 @@ export const democraticQuestions: Question[] = [
   {
     id: 333,
     question: 'What does a \'fair go\' mean?',
-    options: [
-      'A system that ensures that there are formal class distinctions in Australian society',
-      'Australians value more opportunities for higher classes',
-      'What someone achieves in life should be as a result of their talents, work and effort, rather than their wealth or background',
-    ],
+    options: ['A system that ensures that there are formal class distinctions in Australian society', 'Australians value more opportunities for higher classes', 'What someone achieves in life should be as a result of their talents, work and effort, rather than their wealth or background'],
     correctAnswer: 2,
     category: 'democratic_beliefs',
     isValuesQuestion: false,
@@ -470,27 +285,9 @@ export const democraticQuestions: Question[] = [
     recallCount: 2,
   },
   {
-    id: 334,
-    question: 'In Australia, achievement in life should be a result of?',
-    options: [
-      'Your wealth or background',
-      'Which social class you belong to',
-      'Your talent, work and effort',
-    ],
-    correctAnswer: 2,
-    category: 'democratic_beliefs',
-    isValuesQuestion: false,
-    explanation: 'In Australia, achievement in life should be a result of your talent, work, and effort rather than wealth or background.',
-    source: 'Our Common Bond - Democratic Beliefs',
-  },
-  {
     id: 335,
     question: 'What kind of society do Australians believe in?',
-    options: [
-      'Based on class',
-      'Based on gender',
-      'Fair',
-    ],
+    options: ['Based on class', 'Based on gender', 'Fair'],
     correctAnswer: 2,
     category: 'democratic_beliefs',
     isValuesQuestion: false,
@@ -500,11 +297,7 @@ export const democraticQuestions: Question[] = [
   {
     id: 336,
     question: 'Which of these statements about Australian citizenship is correct?',
-    options: [
-      'As an Australian you do not have to obey the laws of Australia',
-      'When you become an Australian citizen, you will have additional responsibilities and privileges',
-      'As an Australian you can only vote in federal elections',
-    ],
+    options: ['As an Australian you do not have to obey the laws of Australia', 'When you become an Australian citizen, you will have additional responsibilities and privileges', 'As an Australian you can only vote in federal elections'],
     correctAnswer: 1,
     category: 'democratic_beliefs',
     isValuesQuestion: false,
@@ -514,11 +307,7 @@ export const democraticQuestions: Question[] = [
   {
     id: 337,
     question: 'What does a person have after becoming an Australian citizen?',
-    options: [
-      'Nothing more than they do as a permanent resident',
-      'The right to buy property anywhere in Australia',
-      'The privilege to apply for an Australian passport and re-enter Australia freely',
-    ],
+    options: ['Nothing more than they do as a permanent resident', 'The right to buy property anywhere in Australia', 'The privilege to apply for an Australian passport and re-enter Australia freely'],
     correctAnswer: 2,
     category: 'democratic_beliefs',
     isValuesQuestion: false,
@@ -529,11 +318,7 @@ export const democraticQuestions: Question[] = [
   {
     id: 338,
     question: 'In which elections must Australian citizens vote?',
-    options: [
-      'In federal elections only',
-      'In federal and state or territory elections, and in referendums',
-      'In state or territory elections, and in a referendum',
-    ],
+    options: ['In federal elections only', 'In federal and state or territory elections, and in referendums', 'In state or territory elections, and in a referendum'],
     correctAnswer: 1,
     category: 'democratic_beliefs',
     isValuesQuestion: false,
@@ -544,11 +329,7 @@ export const democraticQuestions: Question[] = [
   {
     id: 339,
     question: 'Which of the following is a responsibility associated with being an Australian citizen?',
-    options: [
-      'Applying for an Australian passport',
-      'Defending Australia should the need arise',
-      'Buying a property and paying off the mortgage',
-    ],
+    options: ['Applying for an Australian passport', 'Defending Australia should the need arise', 'Buying a property and paying off the mortgage'],
     correctAnswer: 1,
     category: 'democratic_beliefs',
     isValuesQuestion: false,
@@ -559,11 +340,7 @@ export const democraticQuestions: Question[] = [
   {
     id: 340,
     question: 'Which of the following is a responsibility associated with being an Australian citizen?',
-    options: [
-      'Voting in federal and state or territory elections, and in a referendum',
-      'Seeking election to parliament',
-      'Owning a business',
-    ],
+    options: ['Voting in federal and state or territory elections, and in a referendum', 'Seeking election to parliament', 'Owning a business'],
     correctAnswer: 0,
     category: 'democratic_beliefs',
     isValuesQuestion: false,
@@ -574,11 +351,7 @@ export const democraticQuestions: Question[] = [
   {
     id: 341,
     question: 'Which of the following is a privilege associated with being an Australian citizen?',
-    options: [
-      'Buying and selling goods in Australia',
-      'Applying for work in the Australian Public Service or in the Australian Defence Force',
-      'Paying taxes',
-    ],
+    options: ['Buying and selling goods in Australia', 'Applying for work in the Australian Public Service or in the Australian Defence Force', 'Paying taxes'],
     correctAnswer: 1,
     category: 'democratic_beliefs',
     isValuesQuestion: false,
@@ -588,11 +361,7 @@ export const democraticQuestions: Question[] = [
   {
     id: 342,
     question: 'Who can ask for consular assistance from an Australian official while overseas?',
-    options: [
-      'Australian citizens and permanent residents under certain conditions',
-      'Australian citizens and permanent residents',
-      'Australian citizens',
-    ],
+    options: ['Australian citizens and permanent residents under certain conditions', 'Australian citizens and permanent residents', 'Australian citizens'],
     correctAnswer: 2,
     category: 'democratic_beliefs',
     isValuesQuestion: false,
@@ -603,11 +372,7 @@ export const democraticQuestions: Question[] = [
   {
     id: 343,
     question: 'As an Australian citizen, what can you do if you need help while overseas?',
-    options: [
-      'Contact officials from your country of origin only',
-      'Nobody can help you while you are overseas',
-      'Receive consular assistance from an Australian official',
-    ],
+    options: ['Contact officials from your country of origin only', 'Nobody can help you while you are overseas', 'Receive consular assistance from an Australian official'],
     correctAnswer: 2,
     category: 'democratic_beliefs',
     isValuesQuestion: false,
@@ -617,11 +382,7 @@ export const democraticQuestions: Question[] = [
   {
     id: 344,
     question: 'As an Australian citizen, what can you do if your child is born overseas?',
-    options: [
-      'Apply for your child to become an Australian citizen by descent',
-      'Apply for your child to become an Australian permanent resident',
-      'Your child cannot be an Australian citizen if born overseas',
-    ],
+    options: ['Apply for your child to become an Australian citizen by descent', 'Apply for your child to become an Australian permanent resident', 'Your child cannot be an Australian citizen if born overseas'],
     correctAnswer: 0,
     category: 'democratic_beliefs',
     isValuesQuestion: false,
@@ -631,11 +392,7 @@ export const democraticQuestions: Question[] = [
   {
     id: 345,
     question: 'Why do our representatives in government make laws?',
-    options: [
-      'To maintain an orderly, free and safe society',
-      'To impose their views',
-      'To protect their own rights',
-    ],
+    options: ['To maintain an orderly, free and safe society', 'To impose their views', 'To protect their own rights'],
     correctAnswer: 0,
     category: 'democratic_beliefs',
     isValuesQuestion: false,
@@ -645,11 +402,7 @@ export const democraticQuestions: Question[] = [
   {
     id: 346,
     question: 'Who must obey the laws in Australia?',
-    options: [
-      'Only permanent residents and visitors',
-      'Only Aboriginal and Torres Strait Islander peoples',
-      'All Australian citizens and other people in Australia',
-    ],
+    options: ['Only permanent residents and visitors', 'Only Aboriginal and Torres Strait Islander peoples', 'All Australian citizens and other people in Australia'],
     correctAnswer: 2,
     category: 'democratic_beliefs',
     isValuesQuestion: false,
@@ -660,11 +413,7 @@ export const democraticQuestions: Question[] = [
   {
     id: 347,
     question: 'Which of these statements about voting is correct?',
-    options: [
-      'Voting is optional in Australia',
-      'Voting is compulsory in federal and state or territory elections',
-      'It is a responsibility for Australian citizens aged 21 years or over',
-    ],
+    options: ['Voting is optional in Australia', 'Voting is compulsory in federal and state or territory elections', 'It is a responsibility for Australian citizens aged 21 years or over'],
     correctAnswer: 1,
     category: 'democratic_beliefs',
     isValuesQuestion: false,
@@ -675,11 +424,7 @@ export const democraticQuestions: Question[] = [
   {
     id: 348,
     question: 'How can Australian citizens have their say in how the country is governed and contribute to its future?',
-    options: [
-      'By buying a house',
-      'By having their own business',
-      'By voting',
-    ],
+    options: ['By buying a house', 'By having their own business', 'By voting'],
     correctAnswer: 2,
     category: 'democratic_beliefs',
     isValuesQuestion: false,
@@ -688,26 +433,18 @@ export const democraticQuestions: Question[] = [
   },
   {
     id: 349,
-    question: 'As a citizen, it is not compulsory to vote in federal and state or territory elections.',
-    options: [
-      'True',
-      'False',
-      'It depends on the state',
-    ],
-    correctAnswer: 1,
+    question: 'Is it compulsory for Australian citizens aged 18 years or over to vote in federal and state or territory elections?',
+    options: ['Yes — voting is compulsory', 'No — voting is voluntary', 'Only in federal elections'],
+    correctAnswer: 0,
     category: 'democratic_beliefs',
     isValuesQuestion: false,
-    explanation: 'This statement is false. Voting is compulsory for all Australian citizens aged 18 years or over.',
+    explanation: 'Voting is compulsory for all Australian citizens aged 18 years or over in federal and state or territory elections.',
     source: 'Our Common Bond - Democratic Beliefs',
   },
   {
     id: 350,
     question: 'What is a referendum?',
-    options: [
-      'A vote to select a new Prime Minister',
-      'A vote to select a new Governor General',
-      'A vote to change the Australian Constitution',
-    ],
+    options: ['A vote to select a new Prime Minister', 'A vote to select a new Governor General', 'A vote to change the Australian Constitution'],
     correctAnswer: 2,
     category: 'democratic_beliefs',
     isValuesQuestion: false,
@@ -718,11 +455,7 @@ export const democraticQuestions: Question[] = [
   {
     id: 351,
     question: 'Which of these is a responsibility of Australian citizens aged 18 years or over?',
-    options: [
-      'To attend local council meetings',
-      'To vote in federal and state or territory elections, and in a referendum',
-      'To have a current Australian passport',
-    ],
+    options: ['To attend local council meetings', 'To vote in federal and state or territory elections, and in a referendum', 'To have a current Australian passport'],
     correctAnswer: 1,
     category: 'democratic_beliefs',
     isValuesQuestion: false,
@@ -733,11 +466,7 @@ export const democraticQuestions: Question[] = [
   {
     id: 352,
     question: 'Which of these statements about Australian Defence Force is correct?',
-    options: [
-      'It is a personal choice for Australian citizens to defend Australia should the need arise',
-      'Service in the Australian Defence Force is voluntary',
-      'Only members of the Australian Federal Police and State Emergency Services can serve in the Australian Defence Force',
-    ],
+    options: ['It is a personal choice for Australian citizens to defend Australia should the need arise', 'Service in the Australian Defence Force is voluntary', 'Only members of the Australian Federal Police and State Emergency Services can serve in the Australian Defence Force'],
     correctAnswer: 1,
     category: 'democratic_beliefs',
     isValuesQuestion: false,
@@ -748,11 +477,7 @@ export const democraticQuestions: Question[] = [
   {
     id: 353,
     question: 'Should the need arise, who should be committed to joining together to defend the nation and its way of life?',
-    options: [
-      'All Australian soldiers',
-      'All Australian soldiers and the Australian police force',
-      'All Australian citizens',
-    ],
+    options: ['All Australian soldiers', 'All Australian soldiers and the Australian police force', 'All Australian citizens'],
     correctAnswer: 2,
     category: 'democratic_beliefs',
     isValuesQuestion: false,
@@ -762,11 +487,7 @@ export const democraticQuestions: Question[] = [
   {
     id: 354,
     question: 'Who has the responsibility to serve on a jury in Australia if called to do so?',
-    options: [
-      'All Australian citizens',
-      'Australian citizens aged 18 years or over',
-      'Members of the legal profession',
-    ],
+    options: ['All Australian citizens', 'Australian citizens aged 18 years or over', 'Members of the legal profession'],
     correctAnswer: 1,
     category: 'democratic_beliefs',
     isValuesQuestion: false,
@@ -777,11 +498,7 @@ export const democraticQuestions: Question[] = [
   {
     id: 355,
     question: 'What is a jury?',
-    options: [
-      'A group of ordinary Australian men and women who listen to the evidence in a court case and decide if a person is guilty or not guilty',
-      'A group of experienced coaches and trainers who listen to the evidence in a court case and decide if a person is guilty or not guilty',
-      'A group of judges and crown prosecutors who listen to the evidence in a court case and decide if a person is guilty or not guilty',
-    ],
+    options: ['A group of ordinary Australian men and women who listen to the evidence in a court case and decide if a person is guilty or not guilty', 'A group of experienced coaches and trainers who listen to the evidence in a court case and decide if a person is guilty or not guilty', 'A group of judges and crown prosecutors who listen to the evidence in a court case and decide if a person is guilty or not guilty'],
     correctAnswer: 0,
     category: 'democratic_beliefs',
     isValuesQuestion: false,
@@ -792,11 +509,7 @@ export const democraticQuestions: Question[] = [
   {
     id: 356,
     question: 'Who can be called to serve on a jury?',
-    options: [
-      'Any Australian citizens',
-      'Australian citizens who are on the electoral roll',
-      'Australian citizens and permanent residents',
-    ],
+    options: ['Any Australian citizens', 'Australian citizens who are on the electoral roll', 'Australian citizens and permanent residents'],
     correctAnswer: 1,
     category: 'democratic_beliefs',
     isValuesQuestion: false,
@@ -807,11 +520,7 @@ export const democraticQuestions: Question[] = [
   {
     id: 357,
     question: 'What is the purpose of jury service?',
-    options: [
-      'To get some tax credits in exchange for the service',
-      'To allow Australian citizens to earn some money through the court system',
-      'To ensure that the court system is open and fair',
-    ],
+    options: ['To get some tax credits in exchange for the service', 'To allow Australian citizens to earn some money through the court system', 'To ensure that the court system is open and fair'],
     correctAnswer: 2,
     category: 'democratic_beliefs',
     isValuesQuestion: false,
@@ -822,11 +531,7 @@ export const democraticQuestions: Question[] = [
   {
     id: 358,
     question: 'Who can apply for work in the Australian Public Service?',
-    options: [
-      'Australian citizens and permanent residents under certain conditions',
-      'Australian citizens and permanent residents',
-      'Australian citizens',
-    ],
+    options: ['Australian citizens and permanent residents under certain conditions', 'Australian citizens and permanent residents', 'Australian citizens'],
     correctAnswer: 2,
     category: 'democratic_beliefs',
     isValuesQuestion: false,
@@ -836,11 +541,7 @@ export const democraticQuestions: Question[] = [
   {
     id: 359,
     question: 'What is the Australian Defence Force?',
-    options: [
-      'The Army, Navy and Territorial Force',
-      'The Army, Navy and Air Force',
-      'The Ground Force, Navy and Air Force',
-    ],
+    options: ['The Army, Navy and Territorial Force', 'The Army, Navy and Air Force', 'The Ground Force, Navy and Air Force'],
     correctAnswer: 1,
     category: 'democratic_beliefs',
     isValuesQuestion: false,
@@ -850,11 +551,7 @@ export const democraticQuestions: Question[] = [
   {
     id: 360,
     question: 'Who can apply for work in the Australian Defence Force?',
-    options: [
-      'Australian citizens',
-      'Australian citizens and permanent residents under certain conditions',
-      'Australian citizens and permanent residents',
-    ],
+    options: ['Australian citizens', 'Australian citizens and permanent residents under certain conditions', 'Australian citizens and permanent residents'],
     correctAnswer: 1,
     category: 'democratic_beliefs',
     isValuesQuestion: false,
@@ -864,26 +561,18 @@ export const democraticQuestions: Question[] = [
   {
     id: 361,
     question: 'Who can seek election to parliament at the federal, state or territory level?',
-    options: [
-      'Any Australian citizen who is aged 18 years or over',
-      'All Australian citizens who are aged 25 years or over',
-      'Australian citizens who are aged 18 years or over, and who are not dual citizens',
-    ],
-    correctAnswer: 2,
+    options: ['Any Australian citizen who is aged 18 years or over', 'All Australian citizens who are aged 25 years or over', 'Australian citizens who are aged 18 years or over and were born in Australia'],
+    correctAnswer: 0,
     category: 'democratic_beliefs',
     isValuesQuestion: false,
-    explanation: 'Australian citizens who are aged 18 years or over, and who are not dual citizens, can seek election to parliament at the federal, state, or territory level.',
+    explanation: 'Australian citizens aged 18 years or over can seek election to parliament at the federal, state or territory level.',
     source: 'Our Common Bond - Democratic Beliefs',
     recallCount: 1,
   },
   {
     id: 362,
     question: 'Serving in an Australian parliament is?',
-    options: [
-      'Mandatory for Australian citizens aged 18 years and over',
-      'An honor and a serious responsibility',
-      'Allows people to avoid paying income tax',
-    ],
+    options: ['Mandatory for Australian citizens aged 18 years and over', 'An honor and a serious responsibility', 'Allows people to avoid paying income tax'],
     correctAnswer: 1,
     category: 'democratic_beliefs',
     isValuesQuestion: false,
@@ -893,11 +582,7 @@ export const democraticQuestions: Question[] = [
   {
     id: 363,
     question: 'Who has the right to live freely in Australia?',
-    options: [
-      'Australian citizens',
-      'Australian citizens and permanent residents under certain conditions',
-      'Australian citizens and permanent residents',
-    ],
+    options: ['Australian citizens', 'Australian citizens and permanent residents under certain conditions', 'Australian citizens and permanent residents'],
     correctAnswer: 0,
     category: 'democratic_beliefs',
     isValuesQuestion: false,
@@ -905,27 +590,9 @@ export const democraticQuestions: Question[] = [
     source: 'Our Common Bond - Democratic Beliefs',
   },
   {
-    id: 364,
-    question: 'Which of these statements about Australian citizenship is correct?',
-    options: [
-      'If you travel overseas as an Australian citizen, you need a special visa to return to Australia',
-      'Australian citizens have the privilege to apply for an Australian passport',
-      'When you become an Australian citizen, you lose the right to live freely in Australia',
-    ],
-    correctAnswer: 1,
-    category: 'democratic_beliefs',
-    isValuesQuestion: false,
-    explanation: 'Australian citizens have the privilege to apply for an Australian passport and do not need a visa to return to Australia.',
-    source: 'Our Common Bond - Democratic Beliefs',
-  },
-  {
     id: 365,
     question: 'Which of these statements about passports is correct?',
-    options: [
-      'Australian citizens can apply for an Australian passport',
-      'Permanent residents can hold an Australian passport',
-      'Australian citizens need a passport and visa to return to Australia',
-    ],
+    options: ['Australian citizens can apply for an Australian passport', 'Permanent residents can hold an Australian passport', 'Australian citizens need a passport and visa to return to Australia'],
     correctAnswer: 0,
     category: 'democratic_beliefs',
     isValuesQuestion: false,
@@ -935,11 +602,7 @@ export const democraticQuestions: Question[] = [
   {
     id: 366,
     question: 'How is Australia represented in many countries?',
-    options: [
-      'Through a military presence',
-      'Through His Majesty King Charles III',
-      'Through an embassy, high commission or consulate',
-    ],
+    options: ['Through a military presence', 'Through His Majesty King Charles III', 'Through an embassy, high commission or consulate'],
     correctAnswer: 2,
     category: 'democratic_beliefs',
     isValuesQuestion: false,
@@ -949,11 +612,7 @@ export const democraticQuestions: Question[] = [
   {
     id: 367,
     question: 'Which of these is a valid reason for which Australian citizens can ask for help from an Australian government official while overseas?',
-    options: [
-      'Flight cancellation',
-      'Baggage delay',
-      'Accident, serious illness or death',
-    ],
+    options: ['Flight cancellation', 'Baggage delay', 'Accident, serious illness or death'],
     correctAnswer: 2,
     category: 'democratic_beliefs',
     isValuesQuestion: false,
@@ -963,11 +622,7 @@ export const democraticQuestions: Question[] = [
   {
     id: 368,
     question: 'Which of these statements about receiving help from an Australian government official while overseas is correct?',
-    options: [
-      'Officials can issue emergency passports to Australian citizens',
-      'Officials can re-issue a flight ticket for Australian citizens who missed their flight back to Australia',
-      'Officials cannot help in the case of emergencies such as civil unrest and natural disasters',
-    ],
+    options: ['Officials can issue emergency passports to Australian citizens', 'Officials can re-issue a flight ticket for Australian citizens who missed their flight back to Australia', 'Officials cannot help in the case of emergencies such as civil unrest and natural disasters'],
     correctAnswer: 0,
     category: 'democratic_beliefs',
     isValuesQuestion: false,
@@ -977,11 +632,7 @@ export const democraticQuestions: Question[] = [
   {
     id: 369,
     question: 'When in another country, what must Australian citizens do?',
-    options: [
-      'Declare their travel itinerary to the Australian embassy',
-      'Leave their passport at the Australian embassy',
-      'Obey the laws of that country',
-    ],
+    options: ['Declare their travel itinerary to the Australian embassy', 'Leave their passport at the Australian embassy', 'Obey the laws of that country'],
     correctAnswer: 2,
     category: 'democratic_beliefs',
     isValuesQuestion: false,
@@ -991,11 +642,7 @@ export const democraticQuestions: Question[] = [
   {
     id: 370,
     question: 'Who does the government of Australia encourage to participate in society?',
-    options: [
-      'All citizens aged between 25 and 55 years old',
-      'All citizens',
-      'All citizens who own their own business',
-    ],
+    options: ['All citizens aged between 25 and 55 years old', 'All citizens', 'All citizens who own their own business'],
     correctAnswer: 1,
     category: 'democratic_beliefs',
     isValuesQuestion: false,
@@ -1005,11 +652,7 @@ export const democraticQuestions: Question[] = [
   {
     id: 371,
     question: 'Which of the following is a way for Australian citizens to actively participate in society?',
-    options: [
-      'Join neighbourhood and local community organisations',
-      'Avoid political life',
-      'Vacation in Australia',
-    ],
+    options: ['Join neighbourhood and local community organisations', 'Avoid political life', 'Vacation in Australia'],
     correctAnswer: 0,
     category: 'democratic_beliefs',
     isValuesQuestion: false,
@@ -1019,11 +662,7 @@ export const democraticQuestions: Question[] = [
   {
     id: 372,
     question: 'Which of the following is a way for Australian citizens to actively participate in society?',
-    options: [
-      'Have at least 3 children',
-      'Build a successful business',
-      'Volunteer to do social and community work',
-    ],
+    options: ['Have at least 3 children', 'Build a successful business', 'Volunteer to do social and community work'],
     correctAnswer: 2,
     category: 'democratic_beliefs',
     isValuesQuestion: false,
@@ -1033,11 +672,7 @@ export const democraticQuestions: Question[] = [
   {
     id: 373,
     question: 'Which of these statements about tax is correct?',
-    options: [
-      'Paying tax is not required by law',
-      'Paying tax is another important way you directly contribute to the Australian community',
-      'The ATO works to ensure all citizens are aware of their tax obligations to pay as much tax as possible',
-    ],
+    options: ['Paying tax is not required by law', 'Paying tax is another important way you directly contribute to the Australian community', 'The ATO works to ensure all citizens are aware of their tax obligations to pay as much tax as possible'],
     correctAnswer: 1,
     category: 'democratic_beliefs',
     isValuesQuestion: false,
@@ -1047,11 +682,7 @@ export const democraticQuestions: Question[] = [
   {
     id: 374,
     question: 'In Australia, to what type of earnings does tax apply to?',
-    options: [
-      'Earnings from a job or a business only. Investments are exempt',
-      'Earnings from a job or investments. Businesses are exempt',
-      'Earnings from a job, a business or investment',
-    ],
+    options: ['Earnings from a job or a business only. Investments are exempt', 'Earnings from a job or investments. Businesses are exempt', 'Earnings from a job, a business or investment'],
     correctAnswer: 2,
     category: 'democratic_beliefs',
     isValuesQuestion: false,
@@ -1061,11 +692,7 @@ export const democraticQuestions: Question[] = [
   {
     id: 375,
     question: 'Which of these statements about tax is correct?',
-    options: [
-      'Many of the benefits that Australians enjoy are made possible through taxes',
-      'Territory governments and local councils do not collect taxes',
-      'Taxes are not spent on some services such as defence and railways',
-    ],
+    options: ['Many of the benefits that Australians enjoy are made possible through taxes', 'Territory governments and local councils do not collect taxes', 'Taxes are not spent on some services such as defence and railways'],
     correctAnswer: 0,
     category: 'democratic_beliefs',
     isValuesQuestion: false,
@@ -1075,11 +702,7 @@ export const democraticQuestions: Question[] = [
   {
     id: 376,
     question: 'Which one of the following is a service that taxes are spent on?',
-    options: [
-      'Travel',
-      'Private house purchase',
-      'Social security',
-    ],
+    options: ['Travel', 'Private house purchase', 'Social security'],
     correctAnswer: 2,
     category: 'democratic_beliefs',
     isValuesQuestion: false,
@@ -1089,11 +712,7 @@ export const democraticQuestions: Question[] = [
   {
     id: 377,
     question: 'How can Australian citizens support the government to provide important services to the Australian community?',
-    options: [
-      'By working and paying taxes',
-      'By joining an arts or cultural organisation',
-      'By purchasing goods made in Australia',
-    ],
+    options: ['By working and paying taxes', 'By joining an arts or cultural organisation', 'By purchasing goods made in Australia'],
     correctAnswer: 0,
     category: 'democratic_beliefs',
     isValuesQuestion: false,
@@ -1103,11 +722,7 @@ export const democraticQuestions: Question[] = [
   {
     id: 378,
     question: 'In Australia, who collect taxes to pay for services?',
-    options: [
-      'Only federal government',
-      'Only federal, state and territory governments',
-      'Federal, state and territory government and local councils',
-    ],
+    options: ['Only federal government', 'Only federal, state and territory governments', 'Federal, state and territory government and local councils'],
     correctAnswer: 2,
     category: 'democratic_beliefs',
     isValuesQuestion: false,

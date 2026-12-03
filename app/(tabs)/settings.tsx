@@ -12,6 +12,7 @@ import {
   Share,
 } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
+import Constants from 'expo-constants';
 import { Colors, Fonts, Spacing, BorderRadius, Shadows } from '../../constants/theme';
 import { getSettings, saveSettings, resetAllData, AppSettings, DEFAULT_SETTINGS } from '../../utils/storage';
 import RatingPrompt from '../components/RatingPrompt';
@@ -19,7 +20,7 @@ import RatingPrompt from '../components/RatingPrompt';
 const GOOGLE_PLAY_URL =
   'https://play.google.com/store/apps/details?id=xyz.jsmglobal.ace';
 const APP_STORE_URL =
-  'https://apps.apple.com/app/ace-au-citizenship-exam/id6743394564';
+  'https://apps.apple.com/app/ace-au-citizenship-exam/id6767216706';
 const SHARE_TEXT =
   'I\'m using ACE to study for the Australian Citizenship Test — check it out!';
 
@@ -156,6 +157,9 @@ export default function SettingsScreen() {
             </TouchableOpacity>
           ))}
         </View>
+        <Text style={styles.fontSizeHint}>
+          Applies to question, answer and study text.
+        </Text>
       </View>
 
       {/* Resources */}
@@ -234,7 +238,9 @@ export default function SettingsScreen() {
       <View style={styles.settingsGroup}>
         <View style={styles.aboutRow}>
           <Text style={styles.aboutLabel}>Version</Text>
-          <Text style={styles.aboutValue}>1.0.0</Text>
+          <Text style={styles.aboutValue}>
+            {Constants.expoConfig?.version ?? '1.1.0'}
+          </Text>
         </View>
         <View style={styles.divider} />
         <View style={styles.aboutContent}>
@@ -348,6 +354,11 @@ const styles = StyleSheet.create({
     marginBottom: Spacing.sm,
     fontWeight: '600',
   },
+  fontSizeHint: {
+    fontSize: Fonts.sizes.xs,
+    color: Colors.gray,
+    marginTop: Spacing.sm,
+  },
   fontSizeRow: {
     flexDirection: 'row',
     gap: Spacing.sm,
@@ -372,7 +383,7 @@ const styles = StyleSheet.create({
     color: Colors.blue,
   },
   fontSizeLabel2: {
-    fontSize: 11,
+    fontSize: Fonts.sizes.xs,
     color: Colors.gray,
     marginTop: 4,
   },
@@ -417,22 +428,22 @@ const styles = StyleSheet.create({
     lineHeight: 20,
   },
   disclaimerBanner: {
-    backgroundColor: '#FFF3CD',
+    backgroundColor: Colors.warningLight,
     borderRadius: 8,
     padding: 10,
     borderLeftWidth: 3,
-    borderLeftColor: '#FFC107',
+    borderLeftColor: Colors.warning,
     marginBottom: 4,
   },
   disclaimerBannerTitle: {
     fontSize: Fonts.sizes.sm,
     fontWeight: '700',
-    color: '#856404',
+    color: Colors.warningText,
     marginBottom: 4,
   },
   disclaimerBannerText: {
     fontSize: 12,
-    color: '#856404',
+    color: Colors.warningText,
     lineHeight: 18,
   },
   sourceLink: {

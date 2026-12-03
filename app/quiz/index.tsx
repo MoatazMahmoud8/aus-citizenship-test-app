@@ -13,7 +13,7 @@ import { useRouter, useLocalSearchParams } from 'expo-router';
 import { Ionicons } from '@expo/vector-icons';
 import * as Haptics from 'expo-haptics';
 import * as Sentry from '@sentry/react-native';
-import { Colors, Fonts, Spacing, BorderRadius, Shadows } from '../../constants/theme';
+import { Colors, Fonts, Spacing, BorderRadius, Shadows, scaledSize, FontSizePreference } from '../../constants/theme';
 import {
   Question,
   QuizAnswer,
@@ -56,6 +56,7 @@ export default function QuizScreen() {
   const [questionStartTime, setQuestionStartTime] = useState(Date.now());
   const [showTimer, setShowTimer] = useState(true);
   const [hapticEnabled, setHapticEnabled] = useState(true);
+  const [fontSizePref, setFontSizePref] = useState<FontSizePreference>('medium');
   const [isLoading, setIsLoading] = useState(true);
   const [reportedExamQuestionIds, setReportedExamQuestionIds] = useState<number[]>([]);
   const [reportedIssueQuestionIds, setReportedIssueQuestionIds] = useState<number[]>([]);
@@ -75,6 +76,7 @@ export default function QuizScreen() {
     const settings = await getSettings();
     setShowTimer(settings.showTimer);
     setHapticEnabled(settings.hapticEnabled);
+    setFontSizePref(settings.fontSize);
 
     let quizQuestions: Question[];
 
@@ -447,7 +449,17 @@ export default function QuizScreen() {
           </TouchableOpacity>
         </View>
 
-        <Text style={styles.questionText}>{currentQuestion.question}</Text>
+        <Text
+          style={[
+            styles.questionText,
+            {
+              fontSize: scaledSize(Fonts.sizes.xl, fontSizePref),
+              lineHeight: scaledSize(30, fontSizePref),
+            },
+          ]}
+        >
+          {currentQuestion.question}
+        </Text>
 
         {/* Options */}
         <View style={styles.optionsContainer}>
@@ -464,7 +476,17 @@ export default function QuizScreen() {
                   {String.fromCharCode(65 + index)}
                 </Text>
               </View>
-              <Text style={getOptionTextStyle(index)}>{option}</Text>
+              <Text
+                style={[
+                  getOptionTextStyle(index),
+                  {
+                    fontSize: scaledSize(Fonts.sizes.md, fontSizePref),
+                    lineHeight: scaledSize(22, fontSizePref),
+                  },
+                ]}
+              >
+                {option}
+              </Text>
               {showExplanation && index === currentQuestion.correctAnswer && (
                 <Ionicons
                   name="checkmark-circle"
@@ -518,7 +540,15 @@ export default function QuizScreen() {
                   : 'Incorrect'}
               </Text>
             </View>
-            <Text style={styles.explanationText}>
+            <Text
+              style={[
+                styles.explanationText,
+                {
+                  fontSize: scaledSize(Fonts.sizes.md, fontSizePref),
+                  lineHeight: scaledSize(24, fontSizePref),
+                },
+              ]}
+            >
               {currentQuestion.explanation}
             </Text>
             <Text style={styles.sourceText}>
@@ -614,21 +644,6 @@ const styles = StyleSheet.create({
     backgroundColor: Colors.blue,
     borderRadius: 3,
   },
-  valuesBadge: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    marginTop: Spacing.sm,
-    backgroundColor: '#FFF3F3',
-    paddingHorizontal: Spacing.sm,
-    paddingVertical: 4,
-    borderRadius: BorderRadius.sm,
-    gap: 6,
-  },
-  valuesBadgeText: {
-    fontSize: Fonts.sizes.xs,
-    color: Colors.error,
-    fontWeight: '600',
-  },
   scrollView: {
     flex: 1,
   },
@@ -650,19 +665,19 @@ const styles = StyleSheet.create({
     borderRadius: BorderRadius.full,
     backgroundColor: Colors.white,
     borderWidth: 1,
-    borderColor: '#DDE7FF',
+    borderColor: Colors.infoBorder,
     gap: 5,
   },
   questionActionButtonReported: {
     backgroundColor: Colors.lightGreen,
-    borderColor: '#BEE5C8',
+    borderColor: Colors.successBorder,
   },
   issueActionButton: {
-    borderColor: '#F4C7CC',
+    borderColor: Colors.errorBorder,
   },
   issueActionButtonReported: {
     backgroundColor: Colors.lightGreen,
-    borderColor: '#BEE5C8',
+    borderColor: Colors.successBorder,
   },
   questionActionText: {
     fontSize: Fonts.sizes.xs,
