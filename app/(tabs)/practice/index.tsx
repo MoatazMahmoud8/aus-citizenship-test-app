@@ -42,7 +42,7 @@ export default function PracticeScreen() {
       <View style={styles.header}>
         <Text style={styles.headerTitle}>Practice Tests</Text>
         <Text style={styles.headerSubtitle}>
-          {totalQuestions} questions across {allExams.length} practice exams. Choose a format below.
+          {totalQuestions} questions across {regularExams.length} practice exams. Choose a format below.
         </Text>
       </View>
 
