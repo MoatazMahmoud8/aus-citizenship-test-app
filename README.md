@@ -13,9 +13,9 @@ Our Common Bond* and carry a source citation and explanation.
 - **496 practice questions** across the four testable categories
   (Australian Values, Australia and Its People, Democratic Beliefs,
   Government and the Law), each with an explanation
-- **27 practice exams** — 25 full 20-question exams plus a quick
-  most-repeated set and a last-minute drill — applying the real pass
-  rule (≥75% overall **and** all values questions correct)
+- **25 practice exams** — 25 full 20-question exams, plus a quick
+  most-repeated set (15 questions) and a last-minute drill — applying
+  the real pass rule (≥75% overall **and** all values questions correct)
 - **Study guide** covering the testable material, key facts and
   progress tracking with a review list for missed questions
 - Fully offline; no account required
